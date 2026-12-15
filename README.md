@@ -1,5 +1,11 @@
 # PokeManager
 
+[![Total Downloads](https://img.shields.io/github/downloads/xHeffer/PokeManager/total?style=for-the-badge&logo=github&color=fbbf24&label=Downloads)](https://github.com/xHeffer/PokeManager/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/xHeffer/PokeManager?style=for-the-badge&color=10b981&label=Release)](https://github.com/xHeffer/PokeManager/releases/latest)
+[![GitHub Stars](https://img.shields.io/github/stars/xHeffer/PokeManager?style=for-the-badge&color=38bdf8&label=Stars)](https://github.com/xHeffer/PokeManager/stargazers)
+[![Windows x64](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=for-the-badge)](https://github.com/xHeffer/PokeManager/releases/latest)
+[![Freeware](https://img.shields.io/badge/Price-100%25%20Free-a855f7?style=for-the-badge)](LICENSE)
+
 **100% local, free Windows desktop app for Pokémon TCG card recognition, inventory management, UK GBP pricing, thermal/A4 label printing, and marketplace CSV exports — with zero subscriptions or cloud lock-in.**
 
 > **Freeware (Compiled Windows x64 Release):** PokeManager is free to download and use for personal or shop inventory management. Go to the **[Releases](../../releases/latest)** page to download the latest Windows x64 ZIP (`PokeManager_v1.1.0_Windows_x64.zip`).
