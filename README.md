@@ -2,7 +2,7 @@
 
 **100% local, free Windows desktop app for Pokémon TCG card recognition, inventory management, UK GBP pricing, thermal/A4 label printing, and marketplace CSV exports — with zero subscriptions or cloud lock-in.**
 
-> **Freeware (Compiled Windows x64 Release):** PokeManager is free to download and use for personal or shop inventory management. Go to the **[Releases](../../releases/latest)** page to download `PokeManager_v1.0_Windows_x64.zip`.
+> **Freeware (Compiled Windows x64 Release):** PokeManager is free to download and use for personal or shop inventory management. Go to the **[Releases](../../releases/latest)** page to download the latest Windows x64 ZIP (`PokeManager_v1.1.0_Windows_x64.zip`).
 
 ---
 
@@ -24,7 +24,7 @@
 
 ## Key Features
 
-- **Local AI Card Recognition (GPU & CPU):** Matches scanned Pokémon cards against 20,700+ English cards using DINOv2 visual embeddings + FAISS + collector-number OCR verification. Works with automatic sheet-fed scanners (such as Fujitsu ScanSnap iX500/iX1600) in **Simplex** or **Duplex** mode, or drag-and-drop image folders.
+- **Local AI Card Recognition + Scan Learning (GPU & CPU):** Matches scanned Pokémon cards against 20,700+ English cards using DINOv2 visual embeddings + FAISS + collector-number OCR verification — and **automatically learns from every scan you Accept or Fix** so your local AI adapts to your scanner's lighting, sleeves, and holo glare over time. Works with automatic sheet-fed scanners (such as Fujitsu ScanSnap iX500/iX1600) in **Simplex** or **Duplex** mode, or drag-and-drop image folders.
 - **Fast Verification Workflow:** Set Lock for sorted stacks, keyboard hotkeys (`Enter` accept, `1–5` NM–DMG, `V` cycle finish, `R` rescan, `P` print label), 1-click **Verify ≥90%**, audio chimes, and finish-safe **Auto-Merge Duplicates** (Holos/Reverse Holos never merge into Normals).
 - **UK GBP (£) Pricing Engine:** Supports **PulseAPI / PokePulse** (batched set pricing with automatic 1st Edition/promo filtering and 1-click Live Pricing ON/OFF toggle) plus a free zero-key **TCGdex** Cardmarket EUR→GBP fallback, editable **Condition Multipliers** (NM/LP/MP/HP/DMG), and 1-click **eBay UK Sold** comp links.
 - **Label Designer & Scan-to-Pick:** Real-time 300 DPI thermal label designer (`50×25mm` & `57×32mm`) with QR Code or Code128 SKU barcodes, silent Windows thermal printing, 21-up Avery L7160 A4 PDF sheets, and a global `Ctrl+K` **Scan-to-Pick** modal to locate storage bins and mark sold items.
@@ -48,7 +48,7 @@
 
 ## Quick Start (Windows)
 
-1. Download **`PokeManager_v1.0_Windows_x64.zip`** from the **[Latest Release](../../releases/latest)**.
+1. Download **`PokeManager_v1.1.0_Windows_x64.zip`** from the **[Latest Release](../../releases/latest)**.
 2. Extract the ZIP to a permanent folder (e.g. `C:\PokeManager\`).
 3. Double-click **`Setup.bat`**:
    - Automatically creates a local Python 3.12 virtual environment (`.venv`).
