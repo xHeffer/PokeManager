@@ -1,0 +1,77 @@
+# PokeManager
+
+**100% local, free Windows desktop app for Pokémon TCG card recognition, inventory management, UK GBP pricing, thermal/A4 label printing, and marketplace CSV exports — with zero subscriptions or cloud lock-in.**
+
+> **Freeware (Compiled Windows x64 Release):** PokeManager is free to download and use for personal or shop inventory management. Go to the **[Releases](../../releases/latest)** page to download `PokeManager_v1.0_Windows_x64.zip`.
+
+---
+
+## Screenshots
+
+### 1. Live Scan Feed (AI Recognition + Keyboard Triage)
+![Live Scan Feed](assets/1_live_scan_feed.png)
+
+### 2. Inventory Stock & 1-Click Shareable Visual Binder
+![Inventory Stock](assets/2_inventory_stock.png)
+
+### 3. Thermal & A4 Label Designer (QR / Barcode + Bin Location)
+![Label Designer](assets/3_label_designer.png)
+
+### 4. UK Pricing Engine (GBP £) & Marketplace Exports
+![UK Pricing Engine & Marketplace Exports](assets/4_pricing_and_exports.png)
+
+---
+
+## Key Features
+
+- **Local AI Card Recognition (GPU & CPU):** Matches scanned Pokémon cards against 20,700+ English cards using DINOv2 visual embeddings + FAISS + collector-number OCR verification. Works with automatic sheet-fed scanners (such as Fujitsu ScanSnap iX500/iX1600) in **Simplex** or **Duplex** mode, or drag-and-drop image folders.
+- **Fast Verification Workflow:** Set Lock for sorted stacks, keyboard hotkeys (`Enter` accept, `1–5` NM–DMG, `V` cycle finish, `R` rescan, `P` print label), 1-click **Verify ≥90%**, audio chimes, and finish-safe **Auto-Merge Duplicates** (Holos/Reverse Holos never merge into Normals).
+- **UK GBP (£) Pricing Engine:** Supports **PulseAPI / PokePulse** (batched set pricing with automatic 1st Edition/promo filtering and 1-click Live Pricing ON/OFF toggle) plus a free zero-key **TCGdex** Cardmarket EUR→GBP fallback, editable **Condition Multipliers** (NM/LP/MP/HP/DMG), and 1-click **eBay UK Sold** comp links.
+- **Label Designer & Scan-to-Pick:** Real-time 300 DPI thermal label designer (`50×25mm` & `57×32mm`) with QR Code or Code128 SKU barcodes, silent Windows thermal printing, 21-up Avery L7160 A4 PDF sheets, and a global `Ctrl+K` **Scan-to-Pick** modal to locate storage bins and mark sold items.
+- **Shareable Stock Binder & Marketplace CSVs:**
+  - **Visual HTML Binder (`.html`):** Self-contained offline trade binder with embedded card photos, search, set pills, and a buyer tap-to-copy Want List — send directly over WhatsApp, Discord, or Email.
+  - **Copy List / `.TXT` / `.CSV`:** Instant card-number-sorted stock lists for messages or spreadsheets.
+  - **eBay UK Seller Hub Bulk CSV** (Category `183454`, 80-char SEO titles, Item Specifics) & **Cardmarket Stock CSV**.
+- **100% Local & Private:** Your SQLite database (`inventory.db`), scans, and optional API keys stay strictly on your own PC.
+
+---
+
+## System Requirements
+
+- **OS:** Windows 10 or Windows 11 (64-bit)
+- **Python:** Python 3.12 (64-bit) — `Setup.bat` can install it automatically via `winget` if missing
+- **GPU (Recommended):** NVIDIA CUDA GPU (RTX 20/30/40/50 series) for instant recognition — also runs on CPU
+- **Disk Space:** ~4–5 GB for Python dependencies + full 20,700-card offline visual index
+- **Scanner (Optional):** Any document/sheet-fed scanner that saves JPG/PNG scans into a folder (e.g. Fujitsu ScanSnap), or upload/drop images manually
+
+---
+
+## Quick Start (Windows)
+
+1. Download **`PokeManager_v1.0_Windows_x64.zip`** from the **[Latest Release](../../releases/latest)**.
+2. Extract the ZIP to a permanent folder (e.g. `C:\PokeManager\`).
+3. Double-click **`Setup.bat`**:
+   - Automatically creates a local Python 3.12 virtual environment (`.venv`).
+   - Detects your NVIDIA GPU (installs CUDA PyTorch) or falls back to CPU PyTorch.
+   - Downloads the public Pokémon TCG catalog and builds your local offline visual recognition index.
+   - Creates a **PokeManager** Desktop shortcut.
+4. Double-click **PokeManager** on your Desktop (or `PokeManager.vbs`) to launch the desktop app!
+
+---
+
+## FAQ
+
+- **Does this cost anything or require an account?**
+  No. PokeManager is 100% free and runs locally on your PC. Optional third-party pricing keys (such as PulseAPI/PokePulse or eBay Dev keys) are entered locally by you if you want them, or you can use the free zero-key TCGdex fallback.
+- **Can I use it without a ScanSnap scanner?**
+  Yes! You can drop JPG/PNG photos into `scans\inbox\`, use `+ Upload / Test Scan` in the app, or add cards manually from the offline catalog.
+- **How do I back up my inventory?**
+  Just copy your `inventory.db` file (and `scans\archive\` if you want to keep scanned photos).
+
+---
+
+## License
+
+Copyright © 2026 xHeffer. All Rights Reserved. See [LICENSE](LICENSE) for full Freeware terms.
+
+*Pokémon and Pokémon TCG are trademarks of Nintendo, Creatures Inc., and GAME FREAK inc. PokeManager is an independent fan/collector tool and is not affiliated with or endorsed by The Pokémon Company.*

@@ -1,0 +1,7 @@
+# Attach release ZIPs to GitHub Releases rather than committing them to git history
+*.zip
+*.exe
+*.msi
+*.pyd
+*.db
+.venv/
