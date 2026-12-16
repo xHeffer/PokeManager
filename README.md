@@ -8,7 +8,7 @@
 
 **100% local, free Windows desktop app for Pokémon TCG card recognition, inventory management, UK GBP pricing, thermal/A4 label printing, and marketplace CSV exports — with zero subscriptions or cloud lock-in.**
 
-> **Freeware (Compiled Windows x64 Release):** PokeManager is free to download and use for personal or shop inventory management. Go to the **[Releases](../../releases/latest)** page to download the latest Windows x64 ZIP (`PokeManager_v1.1.0_Windows_x64.zip`).
+> **Freeware (Compiled Windows x64 Release):** PokeManager is free to download and use for personal or shop inventory management. Go to the **[Releases](../../releases/latest)** page to download the latest Windows x64 ZIP (`PokeManager_v1.2.0_Windows_x64.zip`).
 
 ---
 
@@ -37,7 +37,8 @@
 - **Shareable Stock Binder & Marketplace CSVs:**
   - **Visual HTML Binder (`.html`):** Self-contained offline trade binder with embedded card photos, search, set pills, and a buyer tap-to-copy Want List — send directly over WhatsApp, Discord, or Email.
   - **Copy List / `.TXT` / `.CSV`:** Instant card-number-sorted stock lists for messages or spreadsheets.
-  - **eBay UK Seller Hub Bulk CSV** (Category `183454`, 80-char SEO titles, Item Specifics) & **Cardmarket Stock CSV**.
+  - **eBay UK Seller Hub Bulk CSV (Individual + Multi-Variation "Pick Your Card" by Set):** Category `183454`, mandatory `ConditionID 4000` + numeric Condition Descriptors (`400010`-`400013`), `PicURL`, Set & Price Range filters, Business Policies, and 80-char SEO titles.
+  - **Cardmarket Bulk Stock CSV:** Set filter, Markup / Min EUR pricing, mapped Conditions (`NM`/`EX`/`GD`/`LP`/`PO`), Foil/Reverse/1st Ed flags, and SKU/Bin Comments.
 - **100% Local & Private:** Your SQLite database (`inventory.db`), scans, and optional API keys stay strictly on your own PC.
 
 ---
@@ -54,7 +55,7 @@
 
 ## Quick Start (Windows)
 
-1. Download **`PokeManager_v1.1.0_Windows_x64.zip`** from the **[Latest Release](../../releases/latest)**.
+1. Download **`PokeManager_v1.2.0_Windows_x64.zip`** from the **[Latest Release](../../releases/latest)**.
 2. Extract the ZIP to a permanent folder (e.g. `C:\PokeManager\`).
 3. Double-click **`Setup.bat`**:
    - Automatically creates a local Python 3.12 virtual environment (`.venv`).
