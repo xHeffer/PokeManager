@@ -25,7 +25,7 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square&logo=windows" alt="Windows 10/11 x64" />
+  <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64%20%2B%20Android%20PWA-0078D6?style=flat-square&logo=windows" alt="Windows 10/11 x64 and Android PWA" />
   <img src="https://img.shields.io/badge/AI%20Engine-CUDA%20GPU%20%2B%20CPU-76B900?style=flat-square&logo=nvidia" alt="NVIDIA CUDA and CPU" />
   <img src="https://img.shields.io/badge/Database-100%25%20Local%20SQLite-0f172a?style=flat-square&logo=sqlite" alt="Local SQLite" />
   <img src="https://img.shields.io/badge/Cards%20Indexed-20%2C700%2B%20English-fbbf24?style=flat-square" alt="20,700+ Cards Indexed" />
@@ -35,7 +35,7 @@
 </p>
 
 <h4>
-  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Latest (v1.2.1)</a>
+  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Latest (v1.3.0)</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/xHeffer/PokeManager/releases/download/v1.0.0/PokeManager_Demo.mp4">🎬 Watch 60s Demo Video</a>
   &nbsp;·&nbsp;
@@ -59,7 +59,7 @@
 
 ```mermaid
 flowchart LR
-    A["📸 ScanSnap Feeder\n(Simplex / Duplex)\nor Dropped Photos"] --> B["🧠 Local AI Engine\nDINOv2 + FAISS + OCR\n+ Scan Learning"]
+    A["📸 ScanSnap Feeder\nAndroid Phone Camera\nor Dropped Photos"] --> B["🧠 Local AI Engine\nDINOv2 + FAISS + OCR\n+ Scan Learning"]
     B --> C["⚡ Live Scan Queue\nHotkeys & Finish Pills\nVerify ≥90%"]
     C --> D["🗄️ Local SQLite Stock\nSKUs, Bins, Conditions\n& Finish-Safe Dupes"]
     D --> E["💷 UK GBP Pricing\nPokePulse / TCGdex\n+ Condition Multipliers"]
@@ -112,11 +112,11 @@ flowchart LR
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>⚡ Rapid Review &amp; Smart Inventory</h3>
+      <h3>⚡ Rapid Review, Stock &amp; Android Companion</h3>
       <ul>
+        <li><strong>📱 Android Mobile Companion (Installable PWA):</strong> Click <strong>Phone</strong> in the header, scan the QR code on Android Chrome, and install to your Home Screen - scan cards with your phone camera, pick QR/barcode labels, edit stock &amp; view an offline-cached inventory list (optional PIN lock + Tailscale 4G/5G HTTPS support).</li>
         <li><strong>Set Lock</strong> for sorted stacks + instant <strong>Fix Card</strong> modal with enlarged scan preview.</li>
         <li><strong>Finish-Safe Duplicate Merging:</strong> Holos and Reverse Holos never accidentally merge into Normals.</li>
-        <li>Confidence triage (<code>Lowest %</code> sort, 1-click <strong>Verify ≥90%</strong>) &amp; subtle Web Audio chimes.</li>
         <li><strong>Scan-to-Pick (<code>Ctrl+K</code>):</strong> Scan a card's QR/Barcode label when it sells to flash its exact storage bin and decrement stock.</li>
       </ul>
     </td>
@@ -160,7 +160,7 @@ flowchart LR
 > [!IMPORTANT]
 > **Windows SmartScreen Notice:** Because PokeManager is a free, unsigned indie release, Windows may show *"Windows protected your PC"* the first time you run `Setup.bat`. Click **More info -> Run anyway** to proceed.
 
-1. Download **`PokeManager_v1.2.1_Windows_x64.zip`** from the **[Latest Release](https://github.com/xHeffer/PokeManager/releases/latest)** (~1.1 MB).
+1. Download **`PokeManager_v1.3.0_Windows_x64.zip`** from the **[Latest Release](https://github.com/xHeffer/PokeManager/releases/latest)** (~1.1 MB).
 2. Extract the ZIP to a permanent folder (e.g. `C:\PokeManager\`).
 3. Double-click **`Setup.bat`**:
    - Automatically checks/installs **Python 3.12 (64-bit)** via `winget` if missing.
@@ -196,6 +196,8 @@ flowchart LR
   No! Any document scanner that saves JPG/PNGs into a folder works automatically, or you can drop photos into `scans\inbox\`, use `+ Upload / Test Scan`, or add cards manually.
 - **Do I need an expensive NVIDIA GPU?**
   No! It runs great on normal CPUs (~1-3 seconds per card). An NVIDIA CUDA GPU simply makes scanning and first-time indexing near-instant.
+- **Can I use PokeManager on my Android phone?**
+  Yes! Click **📱 Phone** in the top bar on Windows, scan the QR code with your Android camera, and tap **Install / Add to Home screen** in Chrome. Run `Enable_Mobile_Access.bat` once if Windows Firewall blocks local Wi-Fi, or pair with free **Tailscale** (`tailscale serve 8000`) for automatic HTTPS live QR camera scanning and 4G/5G card-show access.
 - **How do I upgrade without losing my cards?**
   Just extract the new release ZIP over your existing PokeManager folder. Your `inventory.db`, `scans/`, and `data/` folders are never overwritten.
 - **How do I back up my stock?**
@@ -206,6 +208,7 @@ flowchart LR
 <details>
 <summary><strong>📋 Recent Releases &amp; Changelog (Click to expand)</strong></summary>
 
+- **`v1.3.0`** - Added **Android Mobile Companion PWA** (`/mobile`, installable Home Screen web app), desktop **📱 Phone** QR pairing modal with optional Mobile PIN lock &amp; Tailscale HTTPS auto-detection, Android camera card scanning, live QR/Barcode **Scan-to-Pick**, offline-cached stock browser, and `Enable_Mobile_Access.bat` Windows Firewall helper.
 - **`v1.2.1`** - Multi-set selector in Label Designer (print specific Set(s) or All In Stock), `1 label per copy (Qty)` toggle, and silent **Thermal Batch** printing.
 - **`v1.2.0`** - Upgraded **eBay UK Seller Hub Bulk CSV** (Individual + Multi-Variation "Pick Your Card" by Set, mandatory `CD:Card Condition` numeric IDs `400010-400013`, `PicURL`, Business Policies & Price filters) + upgraded **Cardmarket Stock CSV**.
 - **`v1.1.0`** - Added **Local AI Scan Learning** (`learned_scans.npy`), automatic learning on Accept & Fix, and 1-click **Train AI from Verified Stock**.
