@@ -1,5 +1,6 @@
 # Attach release ZIPs to GitHub Releases rather than committing them to git history
 *.zip
+*.apk
 *.exe
 *.msi
 *.pyd
