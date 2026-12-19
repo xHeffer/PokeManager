@@ -4,9 +4,9 @@
 
 # PokeManager
 
-### **100% Local, Free Windows App for Pokémon TCG Scanning, UK GBP Pricing, Labels & Bulk Exports**
+### **100% Local, Free Windows App for Pokémon TCG Scanning, Self-Learning Finish AI, UK GBP Pricing, Labels & Bulk Exports**
 
-*Scan stacks with a ScanSnap (or drop photos), recognize 20,700+ cards locally with self-learning AI, price in UK £, print QR labels, share offline visual binders, and bulk-upload to eBay UK & Cardmarket - with zero subscriptions.*
+*Scan stacks with a ScanSnap (or phone camera / dropped photos), recognize 26,000+ English & Japanese cards locally with self-learning AI + Holo/Reverse Holo detection, price in UK £, print card & box thermal labels, share offline visual binders, and bulk-upload to eBay UK & Cardmarket - with zero subscriptions.*
 
 <p>
   <a href="https://github.com/xHeffer/PokeManager/releases/latest">
@@ -25,17 +25,17 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64%20%2B%20Android%20PWA-0078D6?style=flat-square&logo=windows" alt="Windows 10/11 x64 and Android PWA" />
+  <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64%20%2B%20Mobile%20PWA-0078D6?style=flat-square&logo=windows" alt="Windows 10/11 x64 and Mobile PWA" />
   <img src="https://img.shields.io/badge/AI%20Engine-CUDA%20GPU%20%2B%20CPU-76B900?style=flat-square&logo=nvidia" alt="NVIDIA CUDA and CPU" />
   <img src="https://img.shields.io/badge/Database-100%25%20Local%20SQLite-0f172a?style=flat-square&logo=sqlite" alt="Local SQLite" />
-  <img src="https://img.shields.io/badge/Cards%20Indexed-20%2C700%2B%20English-fbbf24?style=flat-square" alt="20,700+ Cards Indexed" />
+  <img src="https://img.shields.io/badge/Cards%20Indexed-26%2C000%2B%20EN%20%2B%20JP-fbbf24?style=flat-square" alt="26,000+ EN and JP Cards Indexed" />
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/Price-100%25%20Free%20(Freeware)-a855f7?style=flat-square" alt="100% Free Freeware" />
   </a>
 </p>
 
 <h4>
-  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Latest (v1.3.0)</a>
+  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Latest (v1.4.0)</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/xHeffer/PokeManager/releases/download/v1.0.0/PokeManager_Demo.mp4">🎬 Watch 60s Demo Video</a>
   &nbsp;·&nbsp;
@@ -51,7 +51,7 @@
 ---
 
 > [!TIP]
-> **Battle-Tested in the Real World:** Already used to scan, price, bin, and manage **8,100+ physical Pokémon cards across 51 sets** locally on Windows with zero monthly fees or cloud accounts.
+> **Battle-Tested in the Real World:** Actively used to scan, auto-detect finishes, price, bin, and manage **8,200+ physical English & Japanese Pokémon cards across 58+ sets** locally on Windows with zero monthly fees or cloud accounts.
 
 ---
 
@@ -59,11 +59,11 @@
 
 ```mermaid
 flowchart LR
-    A["📸 ScanSnap Feeder\nAndroid Phone Camera\nor Dropped Photos"] --> B["🧠 Local AI Engine\nDINOv2 + FAISS + OCR\n+ Scan Learning"]
-    B --> C["⚡ Live Scan Queue\nHotkeys & Finish Pills\nVerify ≥90%"]
-    C --> D["🗄️ Local SQLite Stock\nSKUs, Bins, Conditions\n& Finish-Safe Dupes"]
+    A["📸 ScanSnap Feeder\nPhone Camera PWA\nor Dropped Photos"] --> B["🧠 Local AI Engine\nDINOv2 + FAISS + OCR\n+ Holo/Rev Finish AI"]
+    B --> C["⚡ Live Scan Queue\nStrict EN/JP Mode\nHotkeys & Finish Pills"]
+    C --> D["🗄️ Local SQLite Stock\nBulk Edit, Set Browser\n& Finish-Safe Dupes"]
     D --> E["💷 UK GBP Pricing\nPokePulse / TCGdex\n+ Condition Multipliers"]
-    D --> F["🏷️ 300 DPI Labels\nThermal QR / Barcode\n& 21-Up A4 PDFs"]
+    D --> F["🏷️ 300 DPI Labels\nCard QR, Box Stickers\n& 21-Up A4 PDFs"]
     D --> G["📤 Share & Sell\nVisual HTML Binder\neBay UK & Cardmarket CSVs"]
 ```
 
@@ -74,21 +74,21 @@ flowchart LR
 <table>
   <tr>
     <td width="50%">
-      <strong>1. Live Scan Feed (AI Recognition + Keyboard Triage)</strong><br/>
+      <strong>1. Live Scan Feed (AI Recognition + Self-Learning Finish AI)</strong><br/>
       <img src="assets/1_live_scan_feed.png" alt="Live Scan Feed" />
     </td>
     <td width="50%">
-      <strong>2. Inventory Stock (8,100+ Cards · Visual Binder &amp; Filters)</strong><br/>
+      <strong>2. Inventory Stock (8,200+ Cards · EN/JP Set Browser &amp; Bulk Edit)</strong><br/>
       <img src="assets/2_inventory_stock.png" alt="Inventory Stock" />
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <strong>3. Set-Selective Label Designer (QR / Barcode + A4 &amp; Thermal)</strong><br/>
+      <strong>3. Label Designer (Custom Text Sizes, Box Stickers &amp; A4 / Thermal)</strong><br/>
       <img src="assets/3_label_designer.png" alt="Label Designer" />
     </td>
     <td width="50%">
-      <strong>4. UK GBP Pricing Engine, AI Learning &amp; Bulk CSVs</strong><br/>
+      <strong>4. UK GBP Pricing Engine, AI Memory &amp; Bulk CSVs</strong><br/>
       <img src="assets/4_pricing_and_exports.png" alt="UK Pricing Engine and Exports" />
     </td>
   </tr>
@@ -103,21 +103,21 @@ flowchart LR
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 Local AI Recognition + Scan Learning</h3>
+      <h3>🧠 Local AI Recognition + Holo / Reverse AI</h3>
       <ul>
-        <li>Matches against <strong>20,700+ English cards</strong> locally using DINOv2 + FAISS + bottom-corner collector-number OCR.</li>
-        <li><strong>Self-Learning Scan Memory:</strong> Every card you Accept or Fix teaches your local AI how your scanner sees sleeves, lighting &amp; holo glare.</li>
-        <li>1-click <strong>Train AI from Verified Stock</strong> to learn from all previously scanned cards in seconds.</li>
-        <li>Supports automatic sheet-fed scanners (<strong>Fujitsu ScanSnap</strong> Simplex/Duplex) or manual folder drops / uploads.</li>
+        <li>Matches against <strong>26,000+ English &amp; Japanese cards</strong> locally using DINOv2 + FAISS + collector-number OCR (including Vintage Japanese <code>No. XXX</code> Pokédex numbers) and Artwork-Window Rescue.</li>
+        <li><strong>Strict 🇬🇧 EN / 🇯🇵 JP Isolation:</strong> Japanese cards are only matched when <code>JP</code> is selected - never polluting English scans.</li>
+        <li><strong>✨ Self-Learning Holo / Reverse Holo AI:</strong> Choose <code>Auto: Holo / Reverse</code> for foil stacks (or <code>Auto: All Finishes</code>) - analyzes Art Box vs Card Body foil signatures against matte reference art and learns live every time you Accept or tap <code>V</code>.</li>
+        <li><strong>Self-Learning Scan Memory:</strong> Remembers your real ScanSnap lighting, sleeves &amp; glare across up to 6 exemplars per card + OpenCV auto-deskew for angled phone photos.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>⚡ Rapid Review, Stock &amp; Android Companion</h3>
+      <h3>⚡ Stock Management, Bulk Edit &amp; Mobile PWA</h3>
       <ul>
-        <li><strong>📱 Android Mobile Companion (Installable PWA):</strong> Click <strong>Phone</strong> in the header, scan the QR code on Android Chrome, and install to your Home Screen - scan cards with your phone camera, pick QR/barcode labels, edit stock &amp; view an offline-cached inventory list (optional PIN lock + Tailscale 4G/5G HTTPS support).</li>
-        <li><strong>Set Lock</strong> for sorted stacks + instant <strong>Fix Card</strong> modal with enlarged scan preview.</li>
-        <li><strong>Finish-Safe Duplicate Merging:</strong> Holos and Reverse Holos never accidentally merge into Normals.</li>
-        <li><strong>Scan-to-Pick (<code>Ctrl+K</code>):</strong> Scan a card's QR/Barcode label when it sells to flash its exact storage bin and decrement stock.</li>
+        <li><strong>Organized EN/JP Set Browser:</strong> Instant language tabs, live set search, Most Cards / A-Z sorting, and compact/expand view even with 50+ sets.</li>
+        <li><strong>✏️ Bulk Edit:</strong> Batch-update Bin, Condition, Finish, Language, Status, Prices, Quantity, or Notes across checked rows or an entire filtered Set/Bin at once.</li>
+        <li><strong>📱 Zero-Install Mobile Companion PWA:</strong> Click <strong>Phone</strong> in the header, scan the QR code in Android Chrome, and install to your Home Screen for camera scanning, QR Pick &amp; offline stock browsing (with optional PIN lock &amp; Tailscale 4G/5G support).</li>
+        <li><strong>Finish-Safe Merging &amp; Scan-to-Pick (<code>Ctrl+K</code>):</strong> Holos never merge into Normals; scan any QR/Barcode SKU when it sells to flash its exact box and decrement stock.</li>
       </ul>
     </td>
   </tr>
@@ -125,17 +125,17 @@ flowchart LR
     <td width="50%" valign="top">
       <h3>💷 UK GBP (£) Pricing Engine</h3>
       <ul>
-        <li><strong>PulseAPI / PokePulse:</strong> Batched set pricing in native UK GBP (£), with automatic <strong>1st Edition / Shadowless / promo filtering</strong>.</li>
+        <li><strong>PulseAPI / PokePulse:</strong> Batched set pricing in native UK GBP (£), with automatic <strong>1st Edition / Shadowless / promo filtering</strong> and Vintage Japanese support.</li>
         <li><strong>1-Click Live Pricing ON/OFF Toggle</strong> in the top bar (OFF by default = 0 API calls while scanning) + instant <strong>Stop Sync</strong> button.</li>
         <li><strong>Free Zero-Key Fallback:</strong> Built-in TCGdex Cardmarket EUR-&gt;GBP conversion with live ECB FX rates.</li>
         <li>Editable <strong>Condition Multipliers</strong> (NM/LP/MP/HP/DMG) &amp; 1-click <strong>eBay UK Sold</strong> comp links on every card.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🏷️ Labels, Visual Binder &amp; Bulk Exports</h3>
+      <h3>🏷️ Labels, Box Stickers &amp; Bulk Exports</h3>
       <ul>
-        <li><strong>300 DPI Label Designer:</strong> <code>50×25mm</code> &amp; <code>57×32mm</code> thermal labels (QR or Code128) + 21-up Avery L7160 A4 PDFs.</li>
-        <li><strong>Set-Selective Printing:</strong> Tick specific Set(s) or All In Stock, print 1 label per SKU or per <code>Qty</code>, via A4 PDF or silent Windows thermal batch print.</li>
+        <li><strong>300 DPI Card Label Designer:</strong> <code>50x25mm</code> &amp; <code>57x32mm</code> thermal labels (QR or Code128), 21-up Avery L7160 A4 PDFs, set-selective batch printing, and <strong>live Text Size sliders</strong> for every section.</li>
+        <li><strong>📦 Storage Box &amp; Divider Stickers:</strong> Design &amp; silently print bold 300 DPI thermal box stickers with auto-wrapping set titles, Bin/Set/Lang pills, custom text sizing, optional QR, and 1x-4x copies.</li>
         <li><strong>Offline Visual HTML Binder:</strong> Single <code>.html</code> file with embedded card photos &amp; buyer tap-to-copy Want List for WhatsApp/Discord.</li>
         <li><strong>eBay UK Bulk CSV</strong> (Individual + Multi-Variation "Pick Your Card", Cat <code>183454</code>, <code>ConditionID 4000</code>, <code>CD:40001</code>, <code>PicURL</code>) &amp; <strong>Cardmarket Stock CSV</strong>.</li>
       </ul>
@@ -147,7 +147,7 @@ flowchart LR
 
 ## ⚡ Performance Benchmarks (Per Card)
 
-| Hardware | Per-Card Scan Speed | One-Time Full Index (20,700 Cards) |
+| Hardware | Per-Card Scan Speed | One-Time Full English Index (20,700 Cards) |
 | :--- | :---: | :---: |
 | **NVIDIA RTX GPU** *(e.g. RTX 30/40/50 series)* | **~0.1 - 0.2s** *(instant)* | ~2 - 3 mins |
 | **Modern Desktop CPU** *(Ryzen 7 / i7)* | **~0.9s** *(~65 cards/min)* | ~25 - 35 mins |
@@ -160,7 +160,7 @@ flowchart LR
 > [!IMPORTANT]
 > **Windows SmartScreen Notice:** Because PokeManager is a free, unsigned indie release, Windows may show *"Windows protected your PC"* the first time you run `Setup.bat`. Click **More info -> Run anyway** to proceed.
 
-1. Download **`PokeManager_v1.3.0_Windows_x64.zip`** from the **[Latest Release](https://github.com/xHeffer/PokeManager/releases/latest)** (~1.1 MB).
+1. Download **`PokeManager_v1.4.0_Windows_x64.zip`** from the **[Latest Release](https://github.com/xHeffer/PokeManager/releases/latest)** (~1.45 MB).
 2. Extract the ZIP to a permanent folder (e.g. `C:\PokeManager\`).
 3. Double-click **`Setup.bat`**:
    - Automatically checks/installs **Python 3.12 (64-bit)** via `winget` if missing.
@@ -169,6 +169,7 @@ flowchart LR
    - Downloads the public Pokémon TCG catalog and builds your offline AI index *(choose Full Catalog ~3.8 GB or Quick 2-Set Test ~30s)*.
    - Creates a **PokeManager** icon on your Desktop.
 4. Double-click **PokeManager** on your Desktop to launch!
+5. *(Optional)* Want **Japanese cards** too? Run **`Index_Japanese_Catalog.bat`** (or use the Japanese Sync buttons inside **Pricing & Export**) to incrementally append Modern (free TCGdex) or Vintage 1996-2003 Japanese sets without touching your English index.
 
 ---
 
@@ -179,7 +180,7 @@ flowchart LR
 | :--- | :--- |
 | `Enter` / `Space` | Accept card into Inventory & move to next scan |
 | `1` / `2` / `3` / `4` / `5` | Set Condition: `NM` / `LP` / `MP` / `HP` / `DMG` |
-| `V` | Cycle Finish (`Normal` / `Reverse Holo` / `Holo` / `1st Edition` / `Shadowless`) |
+| `V` | Cycle Finish (`Normal` / `Reverse Holo` / `Holo` / `1st Edition` / `Shadowless`) - also teaches the Finish AI |
 | `R` | Re-run AI recognition on the current scan |
 | `P` | Silent print thermal label for the current card |
 | `↑` / `↓` (or `J` / `K`) | Navigate up/down the Scan Queue |
@@ -193,11 +194,11 @@ flowchart LR
 - **Is PokeManager really free?**
   Yes - 100% freeware for personal or shop use with zero subscriptions. Optional third-party pricing keys (PokePulse / eBay Dev) are entered locally by you if you want them, or you can use the free zero-key TCGdex fallback.
 - **Do I need a Fujitsu ScanSnap scanner?**
-  No! Any document scanner that saves JPG/PNGs into a folder works automatically, or you can drop photos into `scans\inbox\`, use `+ Upload / Test Scan`, or add cards manually.
+  No! Any document scanner that saves JPG/PNGs into a folder works automatically, or you can drop photos into `scans\inbox\`, use `+ Upload / Test Scan`, snap photos from your phone via the built-in Mobile PWA, or add cards manually.
+- **Does it work with Japanese cards too?**
+  Yes! Both Modern Japanese sets (free TCGdex) and Vintage 1996-2003 Japanese sets (via PulseAPI) can be indexed alongside English. Use the **🇬🇧 EN / 🇯🇵 JP** toggle on the Live Scan bar so Japanese cards are only matched when `JP` is selected.
 - **Do I need an expensive NVIDIA GPU?**
   No! It runs great on normal CPUs (~1-3 seconds per card). An NVIDIA CUDA GPU simply makes scanning and first-time indexing near-instant.
-- **Can I use PokeManager on my Android phone?**
-  Yes! Click **📱 Phone** in the top bar on Windows, scan the QR code with your Android camera, and tap **Install / Add to Home screen** in Chrome. Run `Enable_Mobile_Access.bat` once if Windows Firewall blocks local Wi-Fi, or pair with free **Tailscale** (`tailscale serve 8000`) for automatic HTTPS live QR camera scanning and 4G/5G card-show access.
 - **How do I upgrade without losing my cards?**
   Just extract the new release ZIP over your existing PokeManager folder. Your `inventory.db`, `scans/`, and `data/` folders are never overwritten.
 - **How do I back up my stock?**
@@ -208,7 +209,8 @@ flowchart LR
 <details>
 <summary><strong>📋 Recent Releases &amp; Changelog (Click to expand)</strong></summary>
 
-- **`v1.3.0`** - Added **Android Mobile Companion PWA** (`/mobile`, installable Home Screen web app), desktop **📱 Phone** QR pairing modal with optional Mobile PIN lock &amp; Tailscale HTTPS auto-detection, Android camera card scanning, live QR/Barcode **Scan-to-Pick**, offline-cached stock browser, and `Enable_Mobile_Access.bat` Windows Firewall helper.
+- **`v1.4.0`** - Added **Self-Learning Holo / Reverse Holo / Normal Finish AI** (`Auto: Holo / Reverse` & `Auto: All Finishes`, benchmarked at 97.4% on real ScanSnap scans), **Japanese Pokémon TCG Catalog** (Modern TCGdex + Vintage 1996-2003 with `No. XXX` OCR & Artwork-Window Rescue) with **strict EN/JP isolation**, **Pro Phone Auto-Deskew**, **📦 Storage Box & Divider Sticker Printer**, **Customizable Label Text Size Sliders**, **✏️ Bulk Edit** (selected rows or full filtered sets), and an **Organized EN/JP Inventory Set Browser**.
+- **`v1.3.0`** - Added **Mobile Companion PWA** (`/mobile`, installable Home Screen web app), desktop **📱 Phone** QR pairing modal with optional Mobile PIN lock &amp; Tailscale HTTPS auto-detection, phone camera card scanning, live QR/Barcode **Scan-to-Pick**, offline-cached stock browser, and `Enable_Mobile_Access.bat` Windows Firewall helper.
 - **`v1.2.1`** - Multi-set selector in Label Designer (print specific Set(s) or All In Stock), `1 label per copy (Qty)` toggle, and silent **Thermal Batch** printing.
 - **`v1.2.0`** - Upgraded **eBay UK Seller Hub Bulk CSV** (Individual + Multi-Variation "Pick Your Card" by Set, mandatory `CD:Card Condition` numeric IDs `400010-400013`, `PicURL`, Business Policies & Price filters) + upgraded **Cardmarket Stock CSV**.
 - **`v1.1.0`** - Added **Local AI Scan Learning** (`learned_scans.npy`), automatic learning on Accept & Fix, and 1-click **Train AI from Verified Stock**.
