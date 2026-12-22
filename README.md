@@ -6,7 +6,7 @@
 
 ### **100% Local, Free Windows App for Pokémon TCG Scanning, Self-Learning Finish AI, UK GBP Pricing, POS Till, Labels & Bulk Exports**
 
-*Scan stacks with a ScanSnap (or phone camera / dropped photos), recognize 50,000+ English, Japanese & Chinese cards locally with self-learning AI + Holo/Reverse Holo detection, price in UK £, ring up sales with a built-in POS Till & thermal receipts, print card & box labels, share offline visual binders, and bulk-upload to eBay UK & Cardmarket - with zero subscriptions.*
+*Scan stacks with a ScanSnap (or phone camera / dropped photos), stock graded slabs, sealed boxes & supplies, recognize 50,000+ English, Japanese & Chinese cards locally with self-learning AI + Holo/Reverse Holo detection, price in UK £, ring up sales with a built-in POS Till & thermal receipts, run a transparent Live Stream Deck, print card & box labels, share offline visual binders, and bulk-upload to eBay UK, Deckd, TikTok Shop UK, Whatnot & Cardmarket - with zero subscriptions.*
 
 <p>
   <a href="https://github.com/xHeffer/PokeManager/releases/latest">
@@ -35,7 +35,7 @@
 </p>
 
 <h4>
-  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Latest (v1.5.1)</a>
+  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Latest (v1.6.0)</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/xHeffer/PokeManager/releases/download/v1.0.0/PokeManager_Demo.mp4">🎬 Watch 60s Demo Video</a>
   &nbsp;·&nbsp;
@@ -53,11 +53,13 @@
 > [!TIP]
 > **Battle-Tested in the Real World:** Actively used to scan, auto-detect finishes, price, bin, and manage **8,200+ physical English & Japanese Pokémon cards across 58+ sets** locally on Windows with zero monthly fees or cloud accounts.
 
-### 🆕 What's New in `v1.5.1`
+### 🆕 What's New in `v1.6.0`
 
-- **Setup.bat & Launcher Hotfix:** Fixed Windows `cmd.exe` parenthesis parse error on fresh installs, added automatic Python 3.12 path detection after `winget`, and friendly setup prompt in `PokeManager.vbs`.
-- **4-Pillar Whatnot Studio:** Official 21-column Auction & Buy It Now CSV exporter, Post-Show Show Report CSV importer with UK fee/profit calc & QR Pack Station, transparent local OBS Studio live card/comp overlay (`/overlay/whatnot`), and optional Direct Whatnot Seller API v2 sync.
-- **eBay UK Seller Hub Overhaul:** Fixed Category 183454 CCG condition descriptor IDs (`400010`/`400015`/`400016`/`400017`), fixed Multi-Variation `PicURL` formatting, removed UTF-8 BOM, added `VerifyAdd` test mode, standard UK Royal Mail postage fallback, 1-click GitHub real-scan hosting, and WOTC vintage 1st-Edition stock-art safety guard.
+- **Manual Add "Bits" (Slabs, Sealed, Supplies & Custom):** Stock PSA/ACE/CGC/BGS graded slabs, sealed boxes/ETBs/packs, binders/sleeves, and custom items with photo upload, Item Type filters, and 1-click 300 DPI QR labels.
+- **Deckd Marketplace CSV:** Official 15-column UK Singles exporter (`Qty=1` per copy, stable User & Catalog SKUs, Graded Slab columns, cross-listing toggle, Pilot batch builder).
+- **TikTok Shop UK, Multi-Channel Orders & Anti-Double-Sell Guard:** TikTok Shop UK bulk CSV exporter, unified eBay UK / TikTok Shop / Whatnot Orders CSV import with QR bin picking, eBay UK Graded Slab export (`ConditionID 2750`), and automatic cross-listed Delist Queue alerts.
+- **Universal Live Stream Deck (`/overlay/live`):** Transparent 9:16 vertical (TikTok Live / Whatnot) & 16:9 landscape (eBay Live / OBS) Browser Source with Card/Slab/Sealed Spotlight, Rip-and-Ship Buyer Queue, Sudden-Death Countdown Timer, and Hit Counter/Ticker.
+- **Clean Export Sidebar & Opt-In GitHub Auto-Update Poller:** Grouped marketplace navigation + offline-safe GitHub Releases checker with safe 1-click updates that never touch your database or scans.
 
 ---
 
@@ -71,7 +73,7 @@ flowchart LR
     D --> E["💷 UK GBP Pricing\nPokePulse / TCGdex\n+ Condition Multipliers"]
     D --> F["💳 POS Till & Deals\nTrade-In, Profit Analytics\n& Thermal Receipts"]
     D --> G["🏷️ 300 DPI Labels\nCard QR, Box Stickers\n& 21-Up A4 PDFs"]
-    D --> H["📤 Share & Sell\nVisual HTML Binder\neBay UK & Cardmarket CSVs"]
+    D --> H["📤 Share & Sell\nLive Stream Deck, Binder\neBay, Deckd, TikTok & Whatnot"]
 ```
 
 ---
@@ -124,6 +126,7 @@ flowchart LR
         <li><strong>Organized EN/JP/CN Set Browser:</strong> Instant language tabs, live set search, Most Cards / A-Z sorting, and compact/expand view across hundreds of sets.</li>
         <li><strong>✏️ Bulk Edit:</strong> Batch-update Bin, Condition, Finish, Language, Status, Prices, Quantity, or Notes across checked rows or an entire filtered Set/Bin at once.</li>
         <li><strong>📱 Zero-Install Mobile Companion PWA:</strong> Click <strong>Phone</strong> in the header, scan the QR code in Android Chrome, and install to your Home Screen for camera scanning, QR Pick &amp; offline stock browsing (with optional PIN lock &amp; Tailscale 4G/5G support).</li>
+        <li><strong>Manual Add "Bits" (Slabs, Sealed &amp; Supplies):</strong> Stock PSA/ACE/CGC/BGS graded slabs, sealed boxes/ETBs/packs, binders/sleeves, and custom items with photo upload, Item Type filters, and 1-click 300 DPI QR labels.</li>
         <li><strong>Finish-Safe Merging &amp; Scan-to-Pick (<code>Ctrl+K</code>):</strong> Holos never merge into Normals; scan any QR/Barcode SKU when it sells to flash its exact box and decrement stock.</li>
       </ul>
     </td>
@@ -155,7 +158,8 @@ flowchart LR
         <li><strong>300 DPI Card Label Designer:</strong> <code>50x25mm</code> &amp; <code>57x32mm</code> thermal labels (QR or Code128), 21-up Avery L7160 A4 PDFs, set-selective batch printing, and <strong>live Text Size sliders</strong> for every section.</li>
         <li><strong>📦 Storage Box &amp; Divider Stickers:</strong> Design &amp; silently print bold 300 DPI thermal box stickers with auto-wrapping set titles, Bin/Set/Lang pills, custom text sizing, optional QR, and 1x-4x copies.</li>
         <li><strong>Offline Visual HTML Binder:</strong> Single <code>.html</code> file with embedded card photos &amp; buyer tap-to-copy Want List for WhatsApp/Discord.</li>
-        <li><strong>eBay UK Bulk CSV</strong> (Individual + Multi-Variation "Pick Your Card", Cat <code>183454</code>, <code>ConditionID 4000</code>, descriptor IDs <code>400010</code>/<code>400015</code>/<code>400016</code>/<code>400017</code>, <code>PicURL</code> &amp; <code>VerifyAdd</code>), <strong>Whatnot Studio</strong> (21-col CSV, Post-Show Pack Station, OBS Overlay &amp; Seller API v2), &amp; <strong>Cardmarket Stock CSV</strong>.</li>
+        <li><strong>Multi-Channel Bulk CSVs &amp; Anti-Double-Sell Guard:</strong> <strong>eBay UK</strong> (Singles Cat <code>183454</code> + Graded Slabs <code>ConditionID 2750</code> + Multi-Variation), <strong>Deckd UK</strong> (15-column Singles &amp; Slabs CSV with Pilot batch builder), <strong>TikTok Shop UK</strong>, <strong>Whatnot Studio</strong>, &amp; <strong>Cardmarket</strong> - plus unified Orders CSV import with QR bin picking and automatic cross-listed Delist Queue alerts.</li>
+        <li><strong>Universal Live Stream Deck (<code>/overlay/live</code>) &amp; Safe Auto-Updater:</strong> Transparent 9:16 vertical (TikTok Live / Whatnot) &amp; 16:9 landscape (eBay Live / OBS) Browser Source with Spotlight, Rip-and-Ship Buyer Queue, Sudden-Death Timer &amp; Hit Ticker, plus an opt-in GitHub Releases update checker that never touches your DB or scans.</li>
       </ul>
     </td>
   </tr>
@@ -178,7 +182,7 @@ flowchart LR
 > [!IMPORTANT]
 > **Windows SmartScreen Notice:** Because PokeManager is a free, unsigned indie release, Windows may show *"Windows protected your PC"* the first time you run `Setup.bat`. Click **More info -> Run anyway** to proceed.
 
-1. Download **`PokeManager_v1.5.1_Windows_x64.zip`** from the **[Latest Release](https://github.com/xHeffer/PokeManager/releases/latest)** (~1.97 MB).
+1. Download **`PokeManager_v1.6.0_Windows_x64.zip`** from the **[Latest Release](https://github.com/xHeffer/PokeManager/releases/latest)** (~2.52 MB).
 2. Extract the ZIP to a permanent folder (e.g. `C:\PokeManager\`).
 3. Double-click **`Setup.bat`**:
    - Automatically checks/installs **Python 3.12 (64-bit)** via `winget` if missing.
@@ -218,7 +222,7 @@ flowchart LR
 - **Do I need an expensive NVIDIA GPU?**
   No! It runs great on normal CPUs (~1-3 seconds per card). An NVIDIA CUDA GPU simply makes scanning and first-time indexing near-instant.
 - **How do I upgrade without losing my cards?**
-  Just extract the new release ZIP over your existing PokeManager folder. Your `inventory.db`, `scans/`, and `data/` folders are never overwritten.
+  Use the opt-in GitHub Auto-Update checker inside PokeManager (safe 1-click update), or simply extract the new release ZIP over your existing PokeManager folder. Your `inventory.db`, `scans/`, and `data/` folders are never overwritten.
 - **How do I back up my stock?**
   Copy your `inventory.db` file (and `scans\archive\` if you want to keep scanned card photos).
 
@@ -227,6 +231,7 @@ flowchart LR
 <details>
 <summary><strong>📋 Recent Releases &amp; Changelog (Click to expand)</strong></summary>
 
+- **`v1.6.0`** - Added **Manual Add "Bits"** (PSA/ACE/CGC/BGS graded slabs, sealed boxes/ETBs/packs, supplies & custom items with photo upload, Item Type filters & 300 DPI QR labels), **Deckd Marketplace CSV** (official 15-column UK Singles & Graded Slab exporter with `Qty=1` per copy, stable SKUs & Pilot batch builder), **TikTok Shop UK, Unified Multi-Channel Orders & Anti-Double-Sell Guard** (TikTok Shop UK bulk CSV, unified eBay UK / TikTok Shop / Whatnot Orders CSV import with QR bin picking, eBay UK Graded Slab export `ConditionID 2750`, automatic Delist Queue alerts), **Universal Live Stream Deck (`/overlay/live`)** (transparent 9:16 vertical & 16:9 landscape OBS/TikTok/Whatnot/eBay Live Browser Source with Spotlight, Rip-and-Ship Buyer Queue, Sudden-Death Timer & Hit Counter/Ticker), plus **Grouped Export Sidebar & Opt-In GitHub Auto-Update Poller**.
 - **`v1.5.1`** - **Setup.bat & Launcher Hotfix** (fixed Windows `cmd.exe` parenthesis parse error, auto Python 3.12 path detection after `winget`, friendly `PokeManager.vbs` setup prompt), **4-Pillar Whatnot Studio** (21-column Auction & Buy It Now CSV exporter, Post-Show Show Report CSV importer with UK fee/profit calc & QR Pack Station, transparent local OBS Studio overlay at `/overlay/whatnot`, optional Direct Whatnot Seller API v2 sync), and **eBay UK Seller Hub Overhaul** (Category 183454 condition descriptor IDs `400010`/`400015`/`400016`/`400017`, Multi-Variation `PicURL` fix, no UTF-8 BOM, `VerifyAdd` test mode, standard UK Royal Mail postage fallback, 1-click GitHub real-scan hosting, WOTC vintage 1st-Edition stock-art guard).
 - **`v1.5.0`** - Added **`💳 POS Till, Deals, Trade-In & Profit Analytics`** tab (Cash/Card/Bank/PayPal/Trade-In/Split payments, quick deal presets `3 for £1`, `3 for £5`, `5 for £10`, `% / £ / Target Deal` discounts, Trade-In calculator with instant add-to-stock, 300 DPI thermal receipts, and UK accounting CSV export), expanded local recognition to **50,000+ EN + JP + CN cards** (**443 Japanese sets 1996-2026 across all 19 eras** + **Chinese Gem Packs Vol. 1-7**), and enforced **strict 3-way `🇬🇧 EN / 🇯🇵 JP / 🇨🇳 CN` isolation**.
 - **`v1.4.0`** - Added **Self-Learning Holo / Reverse Holo / Normal Finish AI** (`Auto: Holo / Reverse` & `Auto: All Finishes`, benchmarked at 97.4% on real ScanSnap scans), **Japanese Pokémon TCG Catalog** (Modern TCGdex + Vintage 1996-2003 with `No. XXX` OCR & Artwork-Window Rescue) with **strict EN/JP isolation**, **Pro Phone Auto-Deskew**, **📦 Storage Box & Divider Sticker Printer**, **Customizable Label Text Size Sliders**, **✏️ Bulk Edit** (selected rows or full filtered sets), and an **Organized EN/JP Inventory Set Browser**.
