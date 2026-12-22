@@ -51,7 +51,7 @@
 ---
 
 > [!TIP]
-> **Battle-Tested in the Real World:** Actively used to scan, auto-detect finishes, price, bin, and manage **8,200+ physical English & Japanese Pokémon cards across 58+ sets** locally on Windows with zero monthly fees or cloud accounts.
+> **Battle-Tested in the Real World:** Actively used to scan, auto-detect finishes, price, bin, and manage **8,800+ physical English, Japanese & Chinese Pokémon cards across 59+ sets** locally on Windows with zero monthly fees or cloud accounts.
 
 ### 🆕 What's New in `v1.6.0`
 
@@ -83,27 +83,50 @@ flowchart LR
 <table>
   <tr>
     <td width="50%">
-      <strong>1. Live Scan Feed (AI Recognition + Self-Learning Finish AI)</strong><br/>
-      <img src="assets/1_live_scan_feed.png" alt="Live Scan Feed" />
+      <strong>1. Live Scan Feed (50,029 EN/JP/CN Cards + Auto Holo/Reverse AI)</strong><br/>
+      <img src="assets/1_live_scan_feed.png" alt="Live Scan Feed with Self-Learning Foil AI" />
     </td>
     <td width="50%">
-      <strong>2. Inventory Stock (8,200+ Cards · EN/JP Set Browser &amp; Bulk Edit)</strong><br/>
-      <img src="assets/2_inventory_stock.png" alt="Inventory Stock" />
+      <strong>2. Inventory Stock (EN/JP/CN Set Browser, Box Stickers, Bits &amp; Bulk Edit)</strong><br/>
+      <img src="assets/2_inventory_stock.png" alt="Inventory Stock Browser" />
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <strong>3. Label Designer (Custom Text Sizes, Box Stickers &amp; A4 / Thermal)</strong><br/>
-      <img src="assets/3_label_designer.png" alt="Label Designer" />
+      <strong>3. 300 DPI Label Designer (Text Size Sliders, QR/Barcode &amp; Box Stickers)</strong><br/>
+      <img src="assets/3_label_designer.png" alt="300 DPI Thermal Label Designer" />
     </td>
     <td width="50%">
-      <strong>4. UK GBP Pricing Engine, AI Memory &amp; Bulk CSVs</strong><br/>
-      <img src="assets/4_pricing_and_exports.png" alt="UK Pricing Engine and Exports" />
+      <strong>4. Card-Show POS Till (1-Tap Deals, Trade-In Credit &amp; Split Payments)</strong><br/>
+      <img src="assets/4_pos_till_checkout.png" alt="POS Till Checkout with Deals and Split Pay" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>5. Whatnot Studio &amp; Multi-Channel QR Pack Station</strong><br/>
+      <img src="assets/5_whatnot_live_studio.png" alt="Whatnot Studio and QR Pack Station" />
+    </td>
+    <td width="50%">
+      <strong>6. Real-Time Sales, COGS &amp; Net Profit Analytics</strong><br/>
+      <img src="assets/6_pos_profit_analytics.png" alt="Sales and Net Profit Analytics" />
     </td>
   </tr>
 </table>
 
 > *(Click any screenshot above to zoom in full-size, or [download/watch the 60s HD Demo Video](https://github.com/xHeffer/PokeManager/releases/download/v1.0.0/PokeManager_Demo.mp4).)*
+
+---
+
+## 🌐 Supported Marketplaces & Live Commerce Channels
+
+| Channel | Bulk Upload / Listing | Orders Import & QR Bin Pack | Live Stream Overlay & Tools |
+| :--- | :--- | :--- | :--- |
+| **eBay UK** | Singles Cat `183454` (CCG IDs `400010/15/16/17`), Multi-Variation "Pick Your Card!", Graded Slabs (`ConditionID 2750`), `VerifyAdd` dry-run & real-scan photo sync | Seller Hub Orders CSV import, sorted Bin pick list, auto-stock deduct & fee/profit calc | eBay Live OBS overlay (`/overlay/live?layout=landscape`) + Anti-Double-Sell Delist alerts |
+| **Deckd UK** | Official 15-col UK Singles & Graded Slab CSV (`Qty=1` per copy, stable `User SKU` & `Catalog SKU`, Pilot batch builder) | Cross-listing toggle (skips Sold automatically) | Automatic Delist Queue alerts when cross-listed cards sell elsewhere |
+| **Whatnot** | Official 21-col Auction & Buy It Now CSV with `#01..#NN` Run-Lists + optional Direct Seller API v2 (`wn_pat_tk_...`) | Post-show Show Report CSV import, buyer bundles, UK fee calc & QR Pack Station | Transparent OBS Card/Comp overlay (`/overlay/whatnot` & `/overlay/live`) |
+| **TikTok Shop / Live UK** | 15-col TikTok Shop UK Bulk CSV (Singles, Slabs, Sealed & Supplies with weights/dimensions & hosted scans) | TikTok Seller Center UK Orders CSV import, fee/profit calc & QR Pack Station | 9:16 Vertical TikTok LIVE Studio overlay (`?layout=vertical`) with Rip-and-Ship Queue, Sudden-Death Timer & Hit Counter |
+| **Cardmarket** | EUR Bulk Stock CSV (`idProduct`, mapped conditions, `IsFoil`/`IsReverseHolo`) + Daily Price Guide importer | UK GBP <-> EUR pricing sync | Offline reference pricing |
+| **In-Person / Card Shows** | Built-in **POS Till** with `3 for £1`, `3 for £5`, `5 for £10`, Trade-In & Split Pay | 300 DPI thermal receipts, 1-tap refunds & UK accounting CSV | Offline Visual HTML Binder for WhatsApp / Discord |
 
 ---
 
