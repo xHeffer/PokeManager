@@ -35,7 +35,7 @@
 </p>
 
 <h4>
-  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Latest (v1.5.0)</a>
+  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Latest (v1.5.1)</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/xHeffer/PokeManager/releases/download/v1.0.0/PokeManager_Demo.mp4">🎬 Watch 60s Demo Video</a>
   &nbsp;·&nbsp;
@@ -52,6 +52,12 @@
 
 > [!TIP]
 > **Battle-Tested in the Real World:** Actively used to scan, auto-detect finishes, price, bin, and manage **8,200+ physical English & Japanese Pokémon cards across 58+ sets** locally on Windows with zero monthly fees or cloud accounts.
+
+### 🆕 What's New in `v1.5.1`
+
+- **Setup.bat & Launcher Hotfix:** Fixed Windows `cmd.exe` parenthesis parse error on fresh installs, added automatic Python 3.12 path detection after `winget`, and friendly setup prompt in `PokeManager.vbs`.
+- **4-Pillar Whatnot Studio:** Official 21-column Auction & Buy It Now CSV exporter, Post-Show Show Report CSV importer with UK fee/profit calc & QR Pack Station, transparent local OBS Studio live card/comp overlay (`/overlay/whatnot`), and optional Direct Whatnot Seller API v2 sync.
+- **eBay UK Seller Hub Overhaul:** Fixed Category 183454 CCG condition descriptor IDs (`400010`/`400015`/`400016`/`400017`), fixed Multi-Variation `PicURL` formatting, removed UTF-8 BOM, added `VerifyAdd` test mode, standard UK Royal Mail postage fallback, 1-click GitHub real-scan hosting, and WOTC vintage 1st-Edition stock-art safety guard.
 
 ---
 
@@ -149,7 +155,7 @@ flowchart LR
         <li><strong>300 DPI Card Label Designer:</strong> <code>50x25mm</code> &amp; <code>57x32mm</code> thermal labels (QR or Code128), 21-up Avery L7160 A4 PDFs, set-selective batch printing, and <strong>live Text Size sliders</strong> for every section.</li>
         <li><strong>📦 Storage Box &amp; Divider Stickers:</strong> Design &amp; silently print bold 300 DPI thermal box stickers with auto-wrapping set titles, Bin/Set/Lang pills, custom text sizing, optional QR, and 1x-4x copies.</li>
         <li><strong>Offline Visual HTML Binder:</strong> Single <code>.html</code> file with embedded card photos &amp; buyer tap-to-copy Want List for WhatsApp/Discord.</li>
-        <li><strong>eBay UK Bulk CSV</strong> (Individual + Multi-Variation "Pick Your Card", Cat <code>183454</code>, <code>ConditionID 4000</code>, <code>CD:40001</code>, <code>PicURL</code>) &amp; <strong>Cardmarket Stock CSV</strong>.</li>
+        <li><strong>eBay UK Bulk CSV</strong> (Individual + Multi-Variation "Pick Your Card", Cat <code>183454</code>, <code>ConditionID 4000</code>, descriptor IDs <code>400010</code>/<code>400015</code>/<code>400016</code>/<code>400017</code>, <code>PicURL</code> &amp; <code>VerifyAdd</code>), <strong>Whatnot Studio</strong> (21-col CSV, Post-Show Pack Station, OBS Overlay &amp; Seller API v2), &amp; <strong>Cardmarket Stock CSV</strong>.</li>
       </ul>
     </td>
   </tr>
@@ -172,7 +178,7 @@ flowchart LR
 > [!IMPORTANT]
 > **Windows SmartScreen Notice:** Because PokeManager is a free, unsigned indie release, Windows may show *"Windows protected your PC"* the first time you run `Setup.bat`. Click **More info -> Run anyway** to proceed.
 
-1. Download **`PokeManager_v1.5.0_Windows_x64.zip`** from the **[Latest Release](https://github.com/xHeffer/PokeManager/releases/latest)** (~1.65 MB).
+1. Download **`PokeManager_v1.5.1_Windows_x64.zip`** from the **[Latest Release](https://github.com/xHeffer/PokeManager/releases/latest)** (~1.97 MB).
 2. Extract the ZIP to a permanent folder (e.g. `C:\PokeManager\`).
 3. Double-click **`Setup.bat`**:
    - Automatically checks/installs **Python 3.12 (64-bit)** via `winget` if missing.
@@ -221,6 +227,7 @@ flowchart LR
 <details>
 <summary><strong>📋 Recent Releases &amp; Changelog (Click to expand)</strong></summary>
 
+- **`v1.5.1`** - **Setup.bat & Launcher Hotfix** (fixed Windows `cmd.exe` parenthesis parse error, auto Python 3.12 path detection after `winget`, friendly `PokeManager.vbs` setup prompt), **4-Pillar Whatnot Studio** (21-column Auction & Buy It Now CSV exporter, Post-Show Show Report CSV importer with UK fee/profit calc & QR Pack Station, transparent local OBS Studio overlay at `/overlay/whatnot`, optional Direct Whatnot Seller API v2 sync), and **eBay UK Seller Hub Overhaul** (Category 183454 condition descriptor IDs `400010`/`400015`/`400016`/`400017`, Multi-Variation `PicURL` fix, no UTF-8 BOM, `VerifyAdd` test mode, standard UK Royal Mail postage fallback, 1-click GitHub real-scan hosting, WOTC vintage 1st-Edition stock-art guard).
 - **`v1.5.0`** - Added **`💳 POS Till, Deals, Trade-In & Profit Analytics`** tab (Cash/Card/Bank/PayPal/Trade-In/Split payments, quick deal presets `3 for £1`, `3 for £5`, `5 for £10`, `% / £ / Target Deal` discounts, Trade-In calculator with instant add-to-stock, 300 DPI thermal receipts, and UK accounting CSV export), expanded local recognition to **50,000+ EN + JP + CN cards** (**443 Japanese sets 1996-2026 across all 19 eras** + **Chinese Gem Packs Vol. 1-7**), and enforced **strict 3-way `🇬🇧 EN / 🇯🇵 JP / 🇨🇳 CN` isolation**.
 - **`v1.4.0`** - Added **Self-Learning Holo / Reverse Holo / Normal Finish AI** (`Auto: Holo / Reverse` & `Auto: All Finishes`, benchmarked at 97.4% on real ScanSnap scans), **Japanese Pokémon TCG Catalog** (Modern TCGdex + Vintage 1996-2003 with `No. XXX` OCR & Artwork-Window Rescue) with **strict EN/JP isolation**, **Pro Phone Auto-Deskew**, **📦 Storage Box & Divider Sticker Printer**, **Customizable Label Text Size Sliders**, **✏️ Bulk Edit** (selected rows or full filtered sets), and an **Organized EN/JP Inventory Set Browser**.
 - **`v1.3.0`** - Added **Mobile Companion PWA** (`/mobile`, installable Home Screen web app), desktop **📱 Phone** QR pairing modal with optional Mobile PIN lock &amp; Tailscale HTTPS auto-detection, phone camera card scanning, live QR/Barcode **Scan-to-Pick**, offline-cached stock browser, and `Enable_Mobile_Access.bat` Windows Firewall helper.
