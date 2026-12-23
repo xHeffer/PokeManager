@@ -35,13 +35,15 @@
 </p>
 
 <h4>
-  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Latest (v1.6.0)</a>
+  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Latest (v1.8.0)</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/xHeffer/PokeManager/releases/download/v1.0.0/PokeManager_Demo.mp4">🎬 Watch 60s Demo Video</a>
   &nbsp;·&nbsp;
   <a href="#-screenshots">📸 Screenshots</a>
   &nbsp;·&nbsp;
   <a href="#-quick-start-windows-64-bit">⚡ Quick Start</a>
+  &nbsp;·&nbsp;
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSfxbCJwARPHAjlf8ixKeuGoMS6Pt-ULxK0cCindLukk2RIHPw/viewform">📝 Beta Feedback</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/xHeffer/PokeManager/issues">💬 Request a Feature</a>
 </h4>
@@ -53,13 +55,12 @@
 > [!TIP]
 > **Battle-Tested in the Real World:** Actively used to scan, auto-detect finishes, price, bin, and manage **8,800+ physical English, Japanese & Chinese Pokémon cards across 59+ sets** locally on Windows with zero monthly fees or cloud accounts.
 
-### 🆕 What's New in `v1.6.0`
+### 🆕 What's New in `v1.8.0`
 
-- **Manual Add "Bits" (Slabs, Sealed, Supplies & Custom):** Stock PSA/ACE/CGC/BGS graded slabs, sealed boxes/ETBs/packs, binders/sleeves, and custom items with photo upload, Item Type filters, and 1-click 300 DPI QR labels.
-- **Deckd Marketplace CSV:** Official 15-column UK Singles exporter (`Qty=1` per copy, stable User & Catalog SKUs, Graded Slab columns, cross-listing toggle, Pilot batch builder).
-- **TikTok Shop UK, Multi-Channel Orders & Anti-Double-Sell Guard:** TikTok Shop UK bulk CSV exporter, unified eBay UK / TikTok Shop / Whatnot Orders CSV import with QR bin picking, eBay UK Graded Slab export (`ConditionID 2750`), and automatic cross-listed Delist Queue alerts.
-- **Universal Live Stream Deck (`/overlay/live`):** Transparent 9:16 vertical (TikTok Live / Whatnot) & 16:9 landscape (eBay Live / OBS) Browser Source with Card/Slab/Sealed Spotlight, Rip-and-Ship Buyer Queue, Sudden-Death Countdown Timer, and Hit Counter/Ticker.
-- **Clean Export Sidebar & Opt-In GitHub Auto-Update Poller:** Grouped marketplace navigation + offline-safe GitHub Releases checker with safe 1-click updates that never touch your database or scans.
+- **English-Translated Japanese & Chinese Set Names:** All 450 Japanese & Chinese sets (including Scarlet & Violet SV1S-SV11W, Mega, Sword & Shield S1-S12a, Sun & Moon, and Simplified Chinese Gem Packs Vol. 1-7) now display clean English set names across the Set picker, Inventory, Labels, POS Till, and exports (e.g. `Ruler of the Black Flame [JP]`, `Terastal Festival ex [JP]`, `The Glory of Team Rocket [JP]`, `Pokémon Card 151 [JP]`).
+- **New Brand Logo & Refreshed Desktop Header:** Brand-new PokeManager PM emblem across the desktop header, Windows `.ico`, taskbar/browser favicon, and Mobile PWA icon with automatic cache busting.
+- **Desktop + Android Companion Version Alignment (`v1.8.0`):** Unified version numbering across Windows Desktop and the Android Companion app, plus automatic local Wi-Fi update detection.
+- **Manual Add "Bits", Deckd CSV, TikTok Shop UK & Universal Live Stream Deck:** Includes all v1.6.0-v1.8.0 marketplace & live commerce tools (PSA/ACE/CGC/BGS Slabs, Sealed, Supplies, official 15-col Deckd CSV, TikTok Shop UK CSV, unified Orders & Anti-Double-Sell Delist Guard, transparent 9:16/16:9 `/overlay/live` OBS Stream Deck, grouped Export Sidebar, and opt-in GitHub Auto-Updater).
 
 ---
 
@@ -103,8 +104,8 @@ flowchart LR
   </tr>
   <tr>
     <td width="50%">
-      <strong>5. Whatnot Studio &amp; Multi-Channel QR Pack Station</strong><br/>
-      <img src="assets/5_whatnot_live_studio.png" alt="Whatnot Studio and QR Pack Station" />
+      <strong>5. Clean Pricing &amp; Export Hub (eBay UK, Deckd, Whatnot, TikTok Shop &amp; Live Stream Deck)</strong><br/>
+      <img src="assets/5_whatnot_live_studio.png" alt="Pricing and Export Hub with Sidebar Menu" />
     </td>
     <td width="50%">
       <strong>6. Real-Time Sales, COGS &amp; Net Profit Analytics</strong><br/>
@@ -254,6 +255,7 @@ flowchart LR
 <details>
 <summary><strong>📋 Recent Releases &amp; Changelog (Click to expand)</strong></summary>
 
+- **`v1.8.0`** - Added **English-Translated Japanese & Chinese Set Names** (all 450 JP/CN sets automatically translated to clean English across the Set dropdown, Inventory, Labels, POS Till, and marketplace exports, with safe startup migration for existing databases), **New PokeManager Brand Logo** across the desktop header, `.ico`, favicon, and Mobile PWA icon, and **Desktop + Android `v1.8.0` version alignment**.
 - **`v1.6.0`** - Added **Manual Add "Bits"** (PSA/ACE/CGC/BGS graded slabs, sealed boxes/ETBs/packs, supplies & custom items with photo upload, Item Type filters & 300 DPI QR labels), **Deckd Marketplace CSV** (official 15-column UK Singles & Graded Slab exporter with `Qty=1` per copy, stable SKUs & Pilot batch builder), **TikTok Shop UK, Unified Multi-Channel Orders & Anti-Double-Sell Guard** (TikTok Shop UK bulk CSV, unified eBay UK / TikTok Shop / Whatnot Orders CSV import with QR bin picking, eBay UK Graded Slab export `ConditionID 2750`, automatic Delist Queue alerts), **Universal Live Stream Deck (`/overlay/live`)** (transparent 9:16 vertical & 16:9 landscape OBS/TikTok/Whatnot/eBay Live Browser Source with Spotlight, Rip-and-Ship Buyer Queue, Sudden-Death Timer & Hit Counter/Ticker), plus **Grouped Export Sidebar & Opt-In GitHub Auto-Update Poller**.
 - **`v1.5.1`** - **Setup.bat & Launcher Hotfix** (fixed Windows `cmd.exe` parenthesis parse error, auto Python 3.12 path detection after `winget`, friendly `PokeManager.vbs` setup prompt), **4-Pillar Whatnot Studio** (21-column Auction & Buy It Now CSV exporter, Post-Show Show Report CSV importer with UK fee/profit calc & QR Pack Station, transparent local OBS Studio overlay at `/overlay/whatnot`, optional Direct Whatnot Seller API v2 sync), and **eBay UK Seller Hub Overhaul** (Category 183454 condition descriptor IDs `400010`/`400015`/`400016`/`400017`, Multi-Variation `PicURL` fix, no UTF-8 BOM, `VerifyAdd` test mode, standard UK Royal Mail postage fallback, 1-click GitHub real-scan hosting, WOTC vintage 1st-Edition stock-art guard).
 - **`v1.5.0`** - Added **`💳 POS Till, Deals, Trade-In & Profit Analytics`** tab (Cash/Card/Bank/PayPal/Trade-In/Split payments, quick deal presets `3 for £1`, `3 for £5`, `5 for £10`, `% / £ / Target Deal` discounts, Trade-In calculator with instant add-to-stock, 300 DPI thermal receipts, and UK accounting CSV export), expanded local recognition to **50,000+ EN + JP + CN cards** (**443 Japanese sets 1996-2026 across all 19 eras** + **Chinese Gem Packs Vol. 1-7**), and enforced **strict 3-way `🇬🇧 EN / 🇯🇵 JP / 🇨🇳 CN` isolation**.
