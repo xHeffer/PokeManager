@@ -21,6 +21,9 @@
   <a href="https://github.com/xHeffer/PokeManager/stargazers">
     <img src="https://img.shields.io/github/stars/xHeffer/PokeManager?style=for-the-badge&color=38bdf8&label=Stars" alt="GitHub Stars" />
   </a>
+  <a href="#-android-companion-google-play-closed-beta">
+    <img src="https://img.shields.io/badge/Google%20Play-Join%20Closed%20Beta-01875F?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play Closed Beta for Testers" />
+  </a>
   <img src="https://komarev.com/ghpvc/?username=xHeffer-PokeManager&label=Page%20Views&color=f97316&style=for-the-badge" alt="Page Views" />
 </p>
 
@@ -35,17 +38,15 @@
 </p>
 
 <h4>
-  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Latest (v1.8.0)</a>
+  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Windows (v1.8.0)</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/xHeffer/PokeManager/releases/download/v1.0.0/PokeManager_Demo.mp4">🎬 Watch 60s Demo Video</a>
+  <a href="#-android-companion-google-play-closed-beta">🤖 Android Beta (Google Play)</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/xHeffer/PokeManager/releases/download/v1.0.0/PokeManager_Demo.mp4">🎬 Watch Demo</a>
   &nbsp;·&nbsp;
   <a href="#-screenshots">📸 Screenshots</a>
   &nbsp;·&nbsp;
-  <a href="#-quick-start-windows-64-bit">⚡ Quick Start</a>
-  &nbsp;·&nbsp;
   <a href="https://docs.google.com/forms/d/e/1FAIpQLSfxbCJwARPHAjlf8ixKeuGoMS6Pt-ULxK0cCindLukk2RIHPw/viewform">📝 Beta Feedback</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/xHeffer/PokeManager/issues">💬 Request a Feature</a>
 </h4>
 
 </div>
@@ -61,6 +62,26 @@
 - **New Brand Logo & Refreshed Desktop Header:** Brand-new PokeManager PM emblem across the desktop header, Windows `.ico`, taskbar/browser favicon, and Mobile PWA icon with automatic cache busting.
 - **Desktop + Android Companion Version Alignment (`v1.8.0`):** Unified version numbering across Windows Desktop and the Android Companion app, plus automatic local Wi-Fi update detection.
 - **Manual Add "Bits", Deckd CSV, TikTok Shop UK & Universal Live Stream Deck:** Includes all v1.6.0-v1.8.0 marketplace & live commerce tools (PSA/ACE/CGC/BGS Slabs, Sealed, Supplies, official 15-col Deckd CSV, TikTok Shop UK CSV, unified Orders & Anti-Double-Sell Delist Guard, transparent 9:16/16:9 `/overlay/live` OBS Stream Deck, grouped Export Sidebar, and opt-in GitHub Auto-Updater).
+
+---
+
+## 🤖 Android Companion (Google Play Closed Beta)
+
+The native **PokeManager Companion** Android app (Live AI Card Scanner, QR Label Pick, Card-Show POS Till with deals & split payments, Multi-Channel Pack Mode, and 100% Offline Sync Queue) is currently in **Google Play Closed Testing**.
+
+<p>
+  <a href="https://play.google.com/apps/testing/com.xheffer.pokemanager">
+    <img src="https://img.shields.io/badge/Google%20Play-Open%20Beta%20Opt--In-01875F?style=for-the-badge&logo=google-play&logoColor=white" alt="Open Google Play Closed Beta Opt-In" />
+  </a>
+  &nbsp;
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSfxbCJwARPHAjlf8ixKeuGoMS6Pt-ULxK0cCindLukk2RIHPw/viewform">
+    <img src="https://img.shields.io/badge/Request%20Invite%20%2F%20Feedback-Google%20Form-6366f1?style=for-the-badge&logo=google-forms&logoColor=white" alt="Request Beta Invite or Submit Feedback" />
+  </a>
+</p>
+
+- **Already on the tester list?** Tap **Open Beta Opt-In** above with your invited Gmail account to install straight from Google Play.
+- **Want to join the Closed Beta?** Submit your Gmail address via the [Beta Feedback / Invite Form](https://docs.google.com/forms/d/e/1FAIpQLSfxbCJwARPHAjlf8ixKeuGoMS6Pt-ULxK0cCindLukk2RIHPw/viewform) (or open a GitHub issue) so we can add you to the tester list.
+- **No PC nearby?** The Android app includes a built-in **Preview Demo Mode** so you can try the POS Till and stock browser immediately.
 
 ---
 
