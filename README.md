@@ -38,7 +38,7 @@
 </p>
 
 <h4>
-  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Windows (v1.8.0)</a>
+  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Windows (v1.8.1)</a>
   &nbsp;·&nbsp;
   <a href="#-android-companion-google-play-closed-beta">🤖 Android Beta (Google Play)</a>
   &nbsp;·&nbsp;
@@ -56,7 +56,12 @@
 > [!TIP]
 > **Battle-Tested in the Real World:** Actively used to scan, auto-detect finishes, price, bin, and manage **8,800+ physical English, Japanese & Chinese Pokémon cards across 59+ sets** locally on Windows with zero monthly fees or cloud accounts.
 
-### 🆕 What's New in `v1.8.0`
+### 🆕 What's New in `v1.8.1`
+
+- **Live Per-Set & In-Stock Price Totals:** Every set pill and set dropdown option in Inventory now displays its live total GBP value, plus a new **Top £** set sort toggle, an **In Stock £** total on the top KPI card and `All Stock` pill, and a live **Set Total / Filtered Stock Totals** summary bar (In Stock £, Market £, List Price £, and Cost Basis £) across all matching cards.
+- **Full Desktop Parity on Mobile & Android Companion:** Added live KPI cards, EN/JP/CN Set Browser with per-set £ totals, Condition/Status/Bin/Sort filters, **+ Add Card Manually** catalog search, **Bulk Edit**, **Merge Duplicates**, **Copy Stock List**, single-item UK price lookup & thermal label printing, plus a brand-new **Tools** tab for POS Sales Analytics, UK Price Sync & FX, Thermal Batch Labels + 300 DPI Box Sticker Designer, and Multi-Channel CSV Exports (eBay UK, Deckd, Whatnot, TikTok Shop UK, Cardmarket & Visual Binder).
+
+### Previously in `v1.8.0`
 
 - **English-Translated Japanese & Chinese Set Names:** All 450 Japanese & Chinese sets (including Scarlet & Violet SV1S-SV11W, Mega, Sword & Shield S1-S12a, Sun & Moon, and Simplified Chinese Gem Packs Vol. 1-7) now display clean English set names across the Set picker, Inventory, Labels, POS Till, and exports (e.g. `Ruler of the Black Flame [JP]`, `Terastal Festival ex [JP]`, `The Glory of Team Rocket [JP]`, `Pokémon Card 151 [JP]`).
 - **New Brand Logo & Refreshed Desktop Header:** Brand-new PokeManager PM emblem across the desktop header, Windows `.ico`, taskbar/browser favicon, and Mobile PWA icon with automatic cache busting.
