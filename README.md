@@ -38,7 +38,7 @@
 </p>
 
 <h4>
-  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Windows (v1.8.1)</a>
+  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Windows (v1.8.2)</a>
   &nbsp;·&nbsp;
   <a href="#-android-companion-google-play-closed-beta">🤖 Android Beta (Google Play)</a>
   &nbsp;·&nbsp;
@@ -56,7 +56,12 @@
 > [!TIP]
 > **Battle-Tested in the Real World:** Actively used to scan, auto-detect finishes, price, bin, and manage **8,800+ physical English, Japanese & Chinese Pokémon cards across 59+ sets** locally on Windows with zero monthly fees or cloud accounts.
 
-### 🆕 What's New in `v1.8.1`
+### 🆕 What's New in `v1.8.2`
+
+- **Full Universal Live Stream Deck on Mobile & Android Companion:** Control your entire PC `/overlay/live` OBS stream from your phone - Rip-and-Ship Buyer Queue (add buyers, pack counts, `+1 Pack`, `Next Buyer`, remove/clear), Sudden-Death Timers (`5s` / `10s` / `15s` / `30s` + custom label), Hit Counter (`-1` / `+1 Hit` / `Reset`), Promo Ticker Bar (text + visible toggle), Auto-Push Scans & Show UK £ toggles, 9:16 & 16:9 OBS URL copy, and 1-tap **📺 Live** spotlight straight from any Stock item.
+- **Includes everything from `v1.8.1`:** Live per-set & In Stock GBP totals, `Top £` set sorting, full mobile Stock parity (`+ Add Card`, `Bulk Edit`, `Merge Duplicates`), and the mobile **Tools** tab (POS Analytics, UK Price Sync, Thermal Labels & Box Stickers, and Multi-Channel CSV Exports).
+
+### Previously in `v1.8.1`
 
 - **Live Per-Set & In-Stock Price Totals:** Every set pill and set dropdown option in Inventory now displays its live total GBP value, plus a new **Top £** set sort toggle, an **In Stock £** total on the top KPI card and `All Stock` pill, and a live **Set Total / Filtered Stock Totals** summary bar (In Stock £, Market £, List Price £, and Cost Basis £) across all matching cards.
 - **Full Desktop Parity on Mobile & Android Companion:** Added live KPI cards, EN/JP/CN Set Browser with per-set £ totals, Condition/Status/Bin/Sort filters, **+ Add Card Manually** catalog search, **Bulk Edit**, **Merge Duplicates**, **Copy Stock List**, single-item UK price lookup & thermal label printing, plus a brand-new **Tools** tab for POS Sales Analytics, UK Price Sync & FX, Thermal Batch Labels + 300 DPI Box Sticker Designer, and Multi-Channel CSV Exports (eBay UK, Deckd, Whatnot, TikTok Shop UK, Cardmarket & Visual Binder).
