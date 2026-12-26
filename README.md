@@ -38,7 +38,7 @@
 </p>
 
 <h4>
-  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Windows (v1.8.2)</a>
+  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Windows (v1.9.0)</a>
   &nbsp;·&nbsp;
   <a href="#-android-companion-google-play-closed-beta">🤖 Android Beta (Google Play)</a>
   &nbsp;·&nbsp;
@@ -56,7 +56,12 @@
 > [!TIP]
 > **Battle-Tested in the Real World:** Actively used to scan, auto-detect finishes, price, bin, and manage **8,800+ physical English, Japanese & Chinese Pokémon cards across 59+ sets** locally on Windows with zero monthly fees or cloud accounts.
 
-### 🆕 What's New in `v1.8.2`
+### 🆕 What's New in `v1.9.0`
+
+- **Standalone Phone Mode on Android (Zero PC Required):** The Android app now bundles the entire **50,085-card English, Japanese & Chinese catalog (`0.74 MB` compressed)** plus an **on-device offline ML Kit OCR card & slab scanner**. Scan cards, auto-detect PSA/ACE/CGC/BGS/TAG graded slabs, search all 50,085 cards in `<15ms`, manage stock & per-set GBP totals, ring up sales in the POS Till, export CSVs, and back up/restore `.json` archives 100% offline on your phone - with optional 1-tap stock push whenever you pair a Windows PC.
+- **Desktop + Android Version Sync (`v1.9.0`):** Synced Windows x64 (`v1.9.0`) and Android (`v1.9.0` / `versionCode 190`) builds with automatic local Wi-Fi update detection.
+
+### Previously in `v1.8.2`
 
 - **Full Universal Live Stream Deck on Mobile & Android Companion:** Control your entire PC `/overlay/live` OBS stream from your phone - Rip-and-Ship Buyer Queue (add buyers, pack counts, `+1 Pack`, `Next Buyer`, remove/clear), Sudden-Death Timers (`5s` / `10s` / `15s` / `30s` + custom label), Hit Counter (`-1` / `+1 Hit` / `Reset`), Promo Ticker Bar (text + visible toggle), Auto-Push Scans & Show UK £ toggles, 9:16 & 16:9 OBS URL copy, and 1-tap **📺 Live** spotlight straight from any Stock item.
 - **Includes everything from `v1.8.1`:** Live per-set & In Stock GBP totals, `Top £` set sorting, full mobile Stock parity (`+ Add Card`, `Bulk Edit`, `Merge Duplicates`), and the mobile **Tools** tab (POS Analytics, UK Price Sync, Thermal Labels & Box Stickers, and Multi-Channel CSV Exports).
@@ -91,7 +96,7 @@ The native **PokeManager Companion** Android app (Live AI Card Scanner, QR Label
 
 - **Already on the tester list?** Tap **Open Beta Opt-In** above with your invited Gmail account to install straight from Google Play.
 - **Want to join the Closed Beta?** Submit your Gmail address via the [Beta Feedback / Invite Form](https://docs.google.com/forms/d/e/1FAIpQLSfxbCJwARPHAjlf8ixKeuGoMS6Pt-ULxK0cCindLukk2RIHPw/viewform) (or open a GitHub issue) so we can add you to the tester list.
-- **No PC nearby?** The Android app includes a built-in **Preview Demo Mode** so you can try the POS Till and stock browser immediately.
+- **No PC nearby?** The Android app now runs in **100% Standalone Phone Mode** out of the box (bundled 50,085-card EN/JP/CN catalog, offline on-device OCR card & slab scanner, local inventory, POS Till, CSV export, and JSON backup/restore), plus an interactive **Preview Demo Mode**.
 
 ---
 
