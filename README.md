@@ -38,7 +38,7 @@
 </p>
 
 <h4>
-  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Windows (v1.9.0)</a>
+  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Windows (v1.9.1)</a>
   &nbsp;·&nbsp;
   <a href="#-android-companion-google-play-closed-beta">🤖 Android Beta (Google Play)</a>
   &nbsp;·&nbsp;
@@ -56,7 +56,12 @@
 > [!TIP]
 > **Battle-Tested in the Real World:** Actively used to scan, auto-detect finishes, price, bin, and manage **8,800+ physical English, Japanese & Chinese Pokémon cards across 59+ sets** locally on Windows with zero monthly fees or cloud accounts.
 
-### 🆕 What's New in `v1.9.0`
+### 🆕 What's New in `v1.9.1`
+
+- **Paste Buyer Want List -> Bin-Sorted Pick List & Quote Builder:** Paste a buyer's copied Visual Binder want list (from Vinted, Facebook, Discord, or text messages) straight into **POS Till** or **Inventory** (on both Windows Desktop and Android). Automatically matches live stock across sets/finishes/conditions, flags sold-out items, sorts your pull list by **Box / Bin location**, copies a ready-to-reply bundle quote (with optional `5% / 10% / 15% / 20%` discount), and loads the entire bundle into **POS Till** in 1 click.
+- **1-Click Live GitHub Pages Binder Publisher:** New **🚀 Publish Live Link** button publishes your searchable Visual Binder (all stock as `index.html`, or any filtered set as `<set>.html`) straight to GitHub Pages with fast lazy-loaded thumbnails and copies the live URL to your clipboard.
+
+### Previously in `v1.9.0`
 
 - **Standalone Phone Mode on Android (Zero PC Required):** The Android app now bundles the entire **50,085-card English, Japanese & Chinese catalog (`0.74 MB` compressed)** plus an **on-device offline ML Kit OCR card & slab scanner**. Scan cards, auto-detect PSA/ACE/CGC/BGS/TAG graded slabs, search all 50,085 cards in `<15ms`, manage stock & per-set GBP totals, ring up sales in the POS Till, export CSVs, and back up/restore `.json` archives 100% offline on your phone - with optional 1-tap stock push whenever you pair a Windows PC.
 - **Desktop + Android Version Sync (`v1.9.0`):** Synced Windows x64 (`v1.9.0`) and Android (`v1.9.0` / `versionCode 190`) builds with automatic local Wi-Fi update detection.
