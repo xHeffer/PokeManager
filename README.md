@@ -38,7 +38,7 @@
 </p>
 
 <h4>
-  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Windows (v1.9.1)</a>
+  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Windows (v1.9.2)</a>
   &nbsp;·&nbsp;
   <a href="#-android-companion-google-play-closed-beta">🤖 Android Beta (Google Play)</a>
   &nbsp;·&nbsp;
@@ -56,7 +56,12 @@
 > [!TIP]
 > **Battle-Tested in the Real World:** Actively used to scan, auto-detect finishes, price, bin, and manage **8,800+ physical English, Japanese & Chinese Pokémon cards across 59+ sets** locally on Windows with zero monthly fees or cloud accounts.
 
-### 🆕 What's New in `v1.9.1`
+### 🆕 What's New in `v1.9.2`
+
+- **eBay UK 1-Click "Free Postage" Price-Baking Mode:** New prominent **🚚 Free Postage** selector on the eBay UK Export card (Windows Desktop & Android) sets eBay postage to `£0.00` (`ShippingService-1:FreeShipping = 1`) for the eBay **Free Postage** badge while automatically adding your chosen Royal Mail stamp/label cost (`+£0.85` 2nd Class, `+£1.55` 2nd Large Letter, `+£1.65` 1st Class, `+£2.70` Tracked 48, or any custom `£` amount) directly onto every exported card's `StartPrice` across both Individual and Multi-Variation ("Pick Your Card!") listings.
+- **eBay UK Simple Delivery Support (Seller Hub Drafts + Auto Parcel Sizing):** New **📦 Simple Delivery** mode supports both **eBay Seller Hub Create Drafts CSV** (`#INFO` template with `Action = Draft`, ideal for UK private accounts on mandatory Simple Delivery to upload 100+ drafts and publish in 1 click without CSV shipping errors) and **Live CSV + Integer Metric Parcel Specs** (auto-sizing `0 kg 100 g` / `24 x 16 x 1 cm` Large Letter for singles and `0 kg 500 g` / `35 x 25 x 8 cm` Small Parcel for slabs & sealed items, plus optional seller-paid postage baking).
+
+### Previously in `v1.9.1`
 
 - **Paste Buyer Want List -> Bin-Sorted Pick List & Quote Builder:** Paste a buyer's copied Visual Binder want list (from Vinted, Facebook, Discord, or text messages) straight into **POS Till** or **Inventory** (on both Windows Desktop and Android). Automatically matches live stock across sets/finishes/conditions, flags sold-out items, sorts your pull list by **Box / Bin location**, copies a ready-to-reply bundle quote (with optional `5% / 10% / 15% / 20%` discount), and loads the entire bundle into **POS Till** in 1 click.
 - **1-Click Live GitHub Pages Binder Publisher:** New **🚀 Publish Live Link** button publishes your searchable Visual Binder (all stock as `index.html`, or any filtered set as `<set>.html`) straight to GitHub Pages with fast lazy-loaded thumbnails and copies the live URL to your clipboard.
