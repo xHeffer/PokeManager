@@ -38,7 +38,7 @@
 </p>
 
 <h4>
-  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Windows (v1.9.3)</a>
+  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Windows (v1.9.4)</a>
   &nbsp;·&nbsp;
   <a href="#-android-companion-google-play-closed-beta">🤖 Android Beta (Google Play)</a>
   &nbsp;·&nbsp;
@@ -56,10 +56,10 @@
 > [!TIP]
 > **Battle-Tested in the Real World:** Actively used to scan, auto-detect finishes, price, bin, and manage **8,800+ physical English, Japanese & Chinese Pokémon cards across 59+ sets** locally on Windows with zero monthly fees or cloud accounts.
 
-### 🆕 What's New in `v1.9.3`
+### 🆕 What's New in `v1.9.4`
 
-- **eBay UK Simple Delivery Enforcement on `<£20` Singles (`150g` Large Letter Tier):** Clicking **📦 Simple Delivery** now defaults to **Live CSV (Forces Simple Post)** and sets singles to `150g` Large Letter (`24 x 16 x 2 cm`), stepping over eBay UK's `<=100g` Trading Card Custom Postage exemption while staying inside Simple Delivery's cheapest **Large Letter (up to 750g/1kg)** tier (`500g+ / 35 x 25 x 8 cm` Small Parcel for slabs & sealed stock).
-- **eBay UK 1-Click "Free Postage" Price-Baking Mode (`100g` Exemption Preserved):** **🚚 Free Postage** sets eBay postage to `£0.00` (`ShippingService-1:FreeShipping = 1`), keeps singles at `100g` (`24 x 16 x 1 cm`) so `<£20` cards qualify for Royal Mail letter postage, and automatically adds your chosen stamp/label cost (`+£0.85` 2nd Class, `+£1.55` 2nd Large Letter, `+£1.65` 1st Class, `+£2.70` Tracked 48, or custom `£`) onto every card's `StartPrice` across Individual and Multi-Variation ("Pick Your Card!") listings.
+- **Penny-Accurate eBay UK Order Import Profit (Buyer Postage + Actual Label Cost + Simple Delivery Detection):** Importing eBay UK Orders CSVs now captures `"Postage and packaging"` paid by the buyer and subtracts your configurable **`Label £`** cost (default `£0.91` Royal Mail 2nd Class Letter label, editable globally and inline per order), while automatically detecting eBay Simple Delivery (`DOMESTIC_VAS`) prepaid-label orders at `£0.00` seller label cost. Re-uploading an eBay Orders CSV safely updates existing orders' profit & linked POS Till Analytics without double-deducting stock.
+- **eBay UK Simple Delivery (`150g LargeEnvelope`) & 1-Click Free Postage Price-Baking:** Fixed invalid `UK_RoyalMailTracked48` service enum (`Error 37`), added `PackageType = LargeEnvelope` (`150g` Large Letter) to force Simple Delivery on `<£20` singles, and added 1-click **🚚 Free Postage** (`+£0.85` / `+£1.55` / `+£1.65` / `+£2.70` baked into `StartPrice` with `ShippingService-1:FreeShipping = 1`).
 
 ### Previously in `v1.9.1`
 
