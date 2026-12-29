@@ -38,7 +38,7 @@
 </p>
 
 <h4>
-  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Windows (v1.9.2)</a>
+  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Windows (v1.9.3)</a>
   &nbsp;·&nbsp;
   <a href="#-android-companion-google-play-closed-beta">🤖 Android Beta (Google Play)</a>
   &nbsp;·&nbsp;
@@ -56,10 +56,10 @@
 > [!TIP]
 > **Battle-Tested in the Real World:** Actively used to scan, auto-detect finishes, price, bin, and manage **8,800+ physical English, Japanese & Chinese Pokémon cards across 59+ sets** locally on Windows with zero monthly fees or cloud accounts.
 
-### 🆕 What's New in `v1.9.2`
+### 🆕 What's New in `v1.9.3`
 
-- **eBay UK 1-Click "Free Postage" Price-Baking Mode:** New prominent **🚚 Free Postage** selector on the eBay UK Export card (Windows Desktop & Android) sets eBay postage to `£0.00` (`ShippingService-1:FreeShipping = 1`) for the eBay **Free Postage** badge while automatically adding your chosen Royal Mail stamp/label cost (`+£0.85` 2nd Class, `+£1.55` 2nd Large Letter, `+£1.65` 1st Class, `+£2.70` Tracked 48, or any custom `£` amount) directly onto every exported card's `StartPrice` across both Individual and Multi-Variation ("Pick Your Card!") listings.
-- **eBay UK Simple Delivery Support (Seller Hub Drafts + Auto Parcel Sizing):** New **📦 Simple Delivery** mode supports both **eBay Seller Hub Create Drafts CSV** (`#INFO` template with `Action = Draft`, ideal for UK private accounts on mandatory Simple Delivery to upload 100+ drafts and publish in 1 click without CSV shipping errors) and **Live CSV + Integer Metric Parcel Specs** (auto-sizing `0 kg 100 g` / `24 x 16 x 1 cm` Large Letter for singles and `0 kg 500 g` / `35 x 25 x 8 cm` Small Parcel for slabs & sealed items, plus optional seller-paid postage baking).
+- **eBay UK Simple Delivery Enforcement on `<£20` Singles (`150g` Large Letter Tier):** Clicking **📦 Simple Delivery** now defaults to **Live CSV (Forces Simple Post)** and sets singles to `150g` Large Letter (`24 x 16 x 2 cm`), stepping over eBay UK's `<=100g` Trading Card Custom Postage exemption while staying inside Simple Delivery's cheapest **Large Letter (up to 750g/1kg)** tier (`500g+ / 35 x 25 x 8 cm` Small Parcel for slabs & sealed stock).
+- **eBay UK 1-Click "Free Postage" Price-Baking Mode (`100g` Exemption Preserved):** **🚚 Free Postage** sets eBay postage to `£0.00` (`ShippingService-1:FreeShipping = 1`), keeps singles at `100g` (`24 x 16 x 1 cm`) so `<£20` cards qualify for Royal Mail letter postage, and automatically adds your chosen stamp/label cost (`+£0.85` 2nd Class, `+£1.55` 2nd Large Letter, `+£1.65` 1st Class, `+£2.70` Tracked 48, or custom `£`) onto every card's `StartPrice` across Individual and Multi-Variation ("Pick Your Card!") listings.
 
 ### Previously in `v1.9.1`
 
