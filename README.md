@@ -38,7 +38,7 @@
 </p>
 
 <h4>
-  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Windows (v1.9.5)</a>
+  <a href="https://github.com/xHeffer/PokeManager/releases/latest">⬇️ Download Windows (v1.9.6)</a>
   &nbsp;·&nbsp;
   <a href="#-android-companion-google-play-closed-beta">🤖 Android Beta (Google Play)</a>
   &nbsp;·&nbsp;
@@ -56,7 +56,7 @@
 > [!TIP]
 > **Battle-Tested in the Real World:** Actively used to scan, auto-detect finishes, price, bin, and manage **8,800+ physical English, Japanese & Chinese Pokémon cards across 59+ sets** locally on Windows with zero monthly fees or cloud accounts.
 
-### 🆕 What's New in `v1.9.5`
+### 🆕 What's New in `v1.9.6`
 
 - **POS Till Profit & Loss Full Multi-Channel Sync (All Time Default + True Sale Dates):** **POS Till -> Sales & Profit Analytics** now defaults to **`All Time`** (instead of hiding prior-day sales under `Today`), backfills every imported eBay UK / TikTok Shop / Whatnot order into `pos_sales` on its **true marketplace sale date**, adds **`🛒 eBay UK`**, **`🎵 TikTok Shop`**, and **`⚡ Whatnot`** to the POS channel filter & breakdown chart, and syncs all-time POS Profit & Loss to the Android Companion.
 - **Penny-Accurate eBay UK Order Import Profit + Simple Delivery & Free Postage Exports:** Includes all `v1.9.4` upgrades (buyer-paid `"Postage and packaging"` + configurable **`Label £`** deduction + automatic `£0` label detection on eBay Simple Delivery `DOMESTIC_VAS` orders, `150g LargeEnvelope` Simple Delivery enforcement, and 1-click **🚚 Free Postage** price-baking).
