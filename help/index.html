@@ -1,0 +1,810 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PokeManager - Help, FAQ &amp; Illustrated Feature Guide</title>
+  <style>
+    :root {
+      --bg: #020617;
+      --surface: #0f172a;
+      --surface-2: #0b1220;
+      --border: #1e293b;
+      --border-soft: #334155;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --amber: #fbbf24;
+      --teal: #2dd4bf;
+      --emerald: #34d399;
+      --sky: #38bdf8;
+      --indigo: #818cf8;
+      --rose: #fb7185;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    a { color: var(--sky); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code, .kbd {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.85em;
+      background: #1e293b;
+      color: #fde68a;
+      padding: 0.12em 0.42em;
+      border-radius: 6px;
+      border: 1px solid #334155;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(2, 6, 23, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--amber), #f97316);
+      color: #020617;
+      font-weight: 900;
+      display: grid;
+      place-items: center;
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 800;
+      color: #fff;
+    }
+    .brand p {
+      margin: 0;
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .topbar-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .search-input {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      color: #fff;
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 13px;
+      min-width: 220px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--amber); }
+    .pill-group {
+      display: flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .pill-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .pill-btn.active {
+      background: var(--amber);
+      color: #020617;
+    }
+    .back-link {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--teal);
+      background: rgba(45, 212, 191, 0.12);
+      border: 1px solid rgba(45, 212, 191, 0.35);
+      padding: 7px 11px;
+      border-radius: 9px;
+      white-space: nowrap;
+    }
+    .layout {
+      max-width: 1260px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 24px;
+      padding: 20px 18px 60px;
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      align-self: start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+      max-height: calc(100vh - 96px);
+      overflow-y: auto;
+    }
+    .nav-heading {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 12px 8px 6px;
+    }
+    .nav-heading:first-child { margin-top: 2px; }
+    .nav-link {
+      display: block;
+      padding: 7px 10px;
+      border-radius: 9px;
+      color: #cbd5e1;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+    .nav-link:hover {
+      background: #1e293b;
+      color: #fff;
+      text-decoration: none;
+    }
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      min-width: 0;
+    }
+    .hero {
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.14), rgba(45, 212, 191, 0.08));
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      border-radius: 20px;
+      padding: 22px;
+    }
+    .hero h2 { margin: 0 0 8px; font-size: 24px; color: #fff; }
+    .hero p { margin: 0 0 14px; color: #cbd5e1; font-size: 14px; max-width: 720px; }
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .stat-chip {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid var(--border-soft);
+      color: #f8fafc;
+    }
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+      scroll-margin-top: 84px;
+    }
+    .section-card.hidden { display: none; }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .section-head h3 {
+      margin: 0;
+      font-size: 20px;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+    .badge {
+      font-size: 10px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 8px;
+      border-radius: 999px;
+    }
+    .badge-both { background: rgba(129, 140, 248, 0.2); color: #c7d2fe; border: 1px solid rgba(129, 140, 248, 0.4); }
+    .badge-android { background: rgba(45, 212, 191, 0.18); color: #99f6e4; border: 1px solid rgba(45, 212, 191, 0.4); }
+    .badge-desktop { background: rgba(251, 191, 36, 0.18); color: #fde68a; border: 1px solid rgba(251, 191, 36, 0.4); }
+    .section-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 18px;
+      align-items: start;
+    }
+    .section-grid.phone {
+      grid-template-columns: 1.45fr 260px;
+    }
+    .section-grid.single {
+      grid-template-columns: 1fr;
+    }
+    .subhead {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--amber);
+      margin: 14px 0 6px;
+    }
+    .subhead:first-child { margin-top: 0; }
+    ul, ol {
+      margin: 0;
+      padding-left: 18px;
+      color: #cbd5e1;
+      font-size: 13.5px;
+    }
+    li { margin-bottom: 5px; }
+    .tip-box {
+      margin-top: 12px;
+      background: rgba(45, 212, 191, 0.09);
+      border: 1px solid rgba(45, 212, 191, 0.3);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      color: #ccfbf1;
+    }
+    .shot-card {
+      margin: 0;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: zoom-in;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .shot-card:hover {
+      border-color: var(--amber);
+      transform: translateY(-1px);
+    }
+    .shot-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #020617;
+    }
+    .shot-card figcaption {
+      padding: 8px 10px;
+      font-size: 11.5px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface-2);
+      margin-bottom: 9px;
+      overflow: hidden;
+    }
+    .faq-item summary {
+      padding: 12px 14px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #f8fafc;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: "+"; color: var(--amber); font-size: 18px; font-weight: 700; }
+    .faq-item[open] summary::after { content: "-"; }
+    .faq-body {
+      padding: 0 14px 13px;
+      font-size: 13px;
+      color: #cbd5e1;
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+    }
+    .no-results {
+      display: none;
+      text-align: center;
+      padding: 40px 20px;
+      background: var(--surface);
+      border: 1px dashed var(--border-soft);
+      border-radius: 16px;
+      color: var(--muted);
+    }
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(2, 6, 23, 0.94);
+      padding: 20px;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 10px;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 96vw;
+      max-height: 84vh;
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+    .lightbox p { margin: 0; font-size: 13px; color: #cbd5e1; text-align: center; }
+    footer {
+      text-align: center;
+      padding: 24px 16px 40px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    @media (max-width: 960px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { position: static; max-height: none; }
+      .section-grid, .section-grid.phone { grid-template-columns: 1fr; }
+      .shot-card { max-width: 360px; }
+      .search-input { min-width: 160px; flex: 1; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">PM</div>
+      <div>
+        <h1>PokeManager Help &amp; Feature Guide</h1>
+        <p>Illustrated explainers &amp; FAQ for Android and Windows Desktop (v1.9.9)</p>
+      </div>
+    </div>
+    <div class="topbar-controls">
+      <input id="guideSearch" class="search-input" type="search" placeholder="Search tabs, buttons, or FAQ..." aria-label="Search guide" />
+      <div class="pill-group" role="tablist" aria-label="Filter by platform">
+        <button class="pill-btn active" data-filter="all">All</button>
+        <button class="pill-btn" data-filter="android">Android</button>
+        <button class="pill-btn" data-filter="desktop">Desktop</button>
+      </div>
+      <a class="back-link" href="https://github.com/xHeffer/PokeManager" target="_blank" rel="noopener">GitHub Repo</a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Guide sections">
+      <div class="nav-heading">Start Here</div>
+      <a class="nav-link" href="#getting-started">Getting Started &amp; Modes</a>
+
+      <div class="nav-heading">Android App</div>
+      <a class="nav-link" href="#android-pos">POS Till (Mobile)</a>
+      <a class="nav-link" href="#android-scan">Card Scanner (Mobile)</a>
+      <a class="nav-link" href="#android-stock">Stock Manager</a>
+      <a class="nav-link" href="#android-tools">Tools &amp; Want List</a>
+      <a class="nav-link" href="#android-setup">Setup, Backups &amp; Updates</a>
+
+      <div class="nav-heading">Windows Desktop</div>
+      <a class="nav-link" href="#desktop-live">Live Scan &amp; Duplex AI</a>
+      <a class="nav-link" href="#desktop-inventory">Inventory &amp; Visual Binder</a>
+      <a class="nav-link" href="#desktop-labels">QR Labels &amp; Box Stickers</a>
+      <a class="nav-link" href="#desktop-exports">Pricing, eBay &amp; Orders</a>
+      <a class="nav-link" href="#desktop-pos">POS Till (Desktop)</a>
+
+      <div class="nav-heading">Support</div>
+      <a class="nav-link" href="#faq">Troubleshooting &amp; FAQ</a>
+    </aside>
+
+    <main class="content">
+      <section class="hero">
+        <h2>Everything PokeManager can do, in plain English</h2>
+        <p>Use this offline-friendly guide to explore every screen on Android and Windows Desktop, learn the fastest scanning and card-show workflows, and troubleshoot common issues. Click any screenshot to zoom in.</p>
+        <div class="hero-stats">
+          <span class="stat-chip">Offline 50,000+ card catalog</span>
+          <span class="stat-chip">Auto-Set AI &amp; Duplex Condition</span>
+          <span class="stat-chip">Card-show POS &amp; Want Lists</span>
+          <span class="stat-chip">eBay UK / Whatnot workflows</span>
+        </div>
+      </section>
+
+      <div id="noResults" class="no-results">No sections or FAQs match your search. Try clearing the filter or searching another keyword.</div>
+
+      <!-- GETTING STARTED -->
+      <article id="getting-started" class="section-card" data-platform="all">
+        <div class="section-head">
+          <h3>🧭 Getting Started &amp; Operating Modes</h3>
+          <span class="badge badge-both">Android &amp; Desktop</span>
+        </div>
+        <div class="section-grid phone">
+          <div>
+            <div class="subhead">Three Ways to Run Android</div>
+            <ul>
+              <li><strong>Standalone Phone Mode (No PC):</strong> Scans cards offline with the built-in 50,000+ EN/JP/CN catalog, tracks inventory in GBP, and runs the POS Till completely on your phone.</li>
+              <li><strong>PC Companion Mode:</strong> Connects to PokeManager on Windows over LAN Wi-Fi or Tailscale (4G/5G) for GPU AI scanning, thermal label printing, and live stock sync.</li>
+              <li><strong>Demo Mode:</strong> Safe sandbox loaded with sample cards, orders, and a Live Deck preview so you can test every feature without touching real stock.</li>
+            </ul>
+            <div class="subhead">First-Run Guided Walkthrough</div>
+            <ol>
+              <li>On a fresh install, the 5-step walkthrough opens automatically.</li>
+              <li>Tap <strong>Next</strong> to preview each real tab behind the card (<code>Setup</code>, <code>Scan</code>, <code>Stock</code>, <code>POS Till</code>, <code>Tools</code>).</li>
+              <li>Tap <strong>Try Demo</strong> on the final step to explore with sample data, or replay anytime from <strong>Setup &rarr; Replay Walkthrough</strong>.</li>
+            </ol>
+            <div class="tip-box">Tip: Inside Demo Mode, watch the top indigo banner for tab-specific action hints. Tap <code>&times;</code> to dismiss the hint anytime.</div>
+          </div>
+          <figure class="shot-card" onclick="openLightbox(this)">
+            <img src="screenshots/android_walkthrough.webp" alt="Android first-run 5-step guided walkthrough modal" loading="lazy" />
+            <figcaption>First-run 5-step guided walkthrough on Android (tap to zoom)</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- ANDROID POS -->
+      <article id="android-pos" class="section-card" data-platform="android">
+        <div class="section-head">
+          <h3>💳 Android: POS Till</h3>
+          <span class="badge badge-android">Android</span>
+        </div>
+        <div class="section-grid phone">
+          <div>
+            <div class="subhead">What It Does</div>
+            <p style="margin:0 0 8px;color:#cbd5e1;font-size:13.5px;">Built for fast card-show and binder sales right from your pocket, online or offline.</p>
+            <div class="subhead">Key Actions</div>
+            <ul>
+              <li><strong>Search or Tap to Add:</strong> Filter stock by name, SKU, set, or bin and tap any card to drop it into the basket.</li>
+              <li><strong>Scan QR to Till:</strong> Point your camera at a PokeManager QR label to add that exact SKU immediately (in Demo Mode this becomes <em>Simulate QR</em>).</li>
+              <li><strong>Deals &amp; Trade-In:</strong> Apply percentage discounts, flat bundle deal totals, or negative trade-in credit lines.</li>
+              <li><strong>Payment Methods:</strong> Record Cash (with change calculator), Card, or Split (Cash + Card), plus optional buyer name and notes.</li>
+              <li><strong>Sales Log &amp; Refunds:</strong> Review today's totals, profit, and issue one-tap refunds that return cards to stock.</li>
+            </ul>
+            <div class="tip-box">When disconnected from your PC in Companion Mode, sales queue locally and sync automatically when you reconnect.</div>
+          </div>
+          <figure class="shot-card" onclick="openLightbox(this)">
+            <img src="screenshots/android_pos.webp" alt="Android POS Till tab in Demo Mode" loading="lazy" />
+            <figcaption>Android POS Till in Demo Mode (tap to zoom)</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- ANDROID SCAN -->
+      <article id="android-scan" class="section-card" data-platform="android">
+        <div class="section-head">
+          <h3>📷 Android: Card Scanner</h3>
+          <span class="badge badge-android">Android</span>
+        </div>
+        <div class="section-grid phone">
+          <div>
+            <div class="subhead">Two Scanning Engines</div>
+            <ul>
+              <li><strong>On-Device AI (Standalone):</strong> Uses your phone's OCR engine against the bundled 50,000+ card catalog with zero internet required.</li>
+              <li><strong>Live PC AI (Companion):</strong> Sends photos directly to your Windows PC GPU (<code>ScanAdapterNet</code>) for ultra-accurate visual matching and live UK pricing.</li>
+              <li><strong>Batch Offline Queue:</strong> At card shows with poor signal, queue photos offline and sync them in one tap later.</li>
+            </ul>
+            <div class="subhead">Getting the Best Match</div>
+            <ol>
+              <li>Lay the card flat on a dark, non-reflective surface in even lighting.</li>
+              <li>Keep the card name and bottom collector number (<code>027/217</code>) inside the viewfinder frame.</li>
+              <li>Review the match, adjust finish/condition/bin, then tap <strong>Accept</strong> (duplicates auto-merge into matching stock).</li>
+            </ol>
+          </div>
+          <figure class="shot-card" onclick="openLightbox(this)">
+            <img src="screenshots/android_scan.webp" alt="Android Card Scanner tab preview" loading="lazy" />
+            <figcaption>Android Scanner tab showing Demo AI preview (tap to zoom)</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- ANDROID STOCK -->
+      <article id="android-stock" class="section-card" data-platform="android">
+        <div class="section-head">
+          <h3>📦 Android: Stock Manager</h3>
+          <span class="badge badge-android">Android</span>
+        </div>
+        <div class="section-grid phone">
+          <div>
+            <div class="subhead">Managing Inventory on Your Phone</div>
+            <ul>
+              <li><strong>Fast Filtering:</strong> Narrow by search query, set, item type (<code>Singles</code>, <code>Slabs</code>, <code>Sealed</code>, <code>Supplies</code>), or bin location.</li>
+              <li><strong>Tap to Edit:</strong> Open any item's bottom sheet to change finish, condition, quantity, list price, cost price, bin, or status.</li>
+              <li><strong>Fix Card:</strong> Swap a mismatched card against the full offline/PC catalog in seconds.</li>
+              <li><strong>Quick Actions:</strong> Refresh UK market price, trigger desktop thermal tag print, spotlight the card on your Live Deck overlay, or check eBay sold comps.</li>
+            </ul>
+          </div>
+          <figure class="shot-card" onclick="openLightbox(this)">
+            <img src="screenshots/android_stock.webp" alt="Android Stock inventory list" loading="lazy" />
+            <figcaption>Android Stock tab with sample inventory (tap to zoom)</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- ANDROID TOOLS -->
+      <article id="android-tools" class="section-card" data-platform="android">
+        <div class="section-head">
+          <h3>🧰 Android: Tools &amp; Want-List Matcher</h3>
+          <span class="badge badge-android">Android</span>
+        </div>
+        <div class="section-grid phone">
+          <div>
+            <div class="subhead">Built-In Seller Utilities</div>
+            <ul>
+              <li><strong>Paste Buyer Want List:</strong> Paste a buyer's copied binder list from WhatsApp, Instagram, Facebook, or Vinted. PokeManager matches your in-stock cards, shows the exact bins to pull, lets you apply bundle discounts (0% to 20%), copies a ready-to-send quote, and loads everything straight into POS Till.</li>
+              <li><strong>Orders &amp; Delist Tracker:</strong> Pack Whatnot/eBay/TikTok orders with QR verification and clear cross-listed delist tasks.</li>
+              <li><strong>Live Deck Overlay:</strong> Spotlight cards, manage a rip queue, and run stream timers during live breaks.</li>
+              <li><strong>Analytics:</strong> Track stock totals, market value, and daily POS revenue.</li>
+            </ul>
+          </div>
+          <figure class="shot-card" onclick="openLightbox(this)">
+            <img src="screenshots/android_tools.webp" alt="Android Tools tab" loading="lazy" />
+            <figcaption>Android Tools tab (tap to zoom)</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- ANDROID SETUP -->
+      <article id="android-setup" class="section-card" data-platform="android">
+        <div class="section-head">
+          <h3>⚙️ Android: Setup, Backups &amp; Community</h3>
+          <span class="badge badge-android">Android</span>
+        </div>
+        <div class="section-grid phone">
+          <div>
+            <div class="subhead">Modes &amp; Data Safety</div>
+            <ul>
+              <li><strong>Operating Mode Switch:</strong> Flip between Standalone (No PC) and PC Companion anytime.</li>
+              <li><strong>Backup &amp; Restore:</strong> Export your standalone stock and POS sales as a <code>.json</code> backup or <code>.csv</code> spreadsheet via Android's share sheet, or restore a backup anytime.</li>
+              <li><strong>Push Phone Stock to PC:</strong> When paired with Windows, upload standalone SKUs straight into your desktop database.</li>
+              <li><strong>Wi-Fi APK Update:</strong> When a newer APK lives in your PC PokeManager folder, download and update over Wi-Fi in one tap.</li>
+            </ul>
+            <div class="subhead">Help &amp; Community Card</div>
+            <ul>
+              <li><strong>Replay Walkthrough</strong> &amp; <strong>Help &amp; FAQ</strong> quick sheet.</li>
+              <li><strong>Rate on Google Play</strong> and <strong>Send Feedback</strong> (opens GitHub Issues with your version pre-filled).</li>
+              <li><strong>What's New</strong> notes and an editable <strong>Share App Message</strong>.</li>
+            </ul>
+          </div>
+          <figure class="shot-card" onclick="openLightbox(this)">
+            <img src="screenshots/android_setup.webp" alt="Android Setup tab showing Help and Community card" loading="lazy" />
+            <figcaption>Android Setup tab with Help &amp; Community controls (tap to zoom)</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- DESKTOP LIVE SCAN -->
+      <article id="desktop-live" class="section-card" data-platform="desktop">
+        <div class="section-head">
+          <h3>⚡ Desktop: Live Scan &amp; Duplex AI</h3>
+          <span class="badge badge-desktop">Desktop</span>
+        </div>
+        <div class="section-grid">
+          <div>
+            <div class="subhead">High-Speed Batch Intake</div>
+            <ul>
+              <li><strong>ScanSnap Watch Folder:</strong> Drop duplex front/back scans into <code>scans/inbox</code> and cards appear live in the review queue.</li>
+              <li><strong>All-Sets Auto-Set AI:</strong> Trained <code>ScanAdapterNet</code> recognizes cards across all English sets without locking to a single set first. Use <strong>Quick Fit (2s)</strong> to retrain as your collection grows.</li>
+              <li><strong>Duplex AI Condition Estimator:</strong> Automatically checks back scan edges/corners (filtering dust streaks and noise) and suggests a starting condition badge like <code>NM</code> or <code>LP</code>.</li>
+              <li><strong>Set-Aware Finish Pills:</strong> Shows relevant finishes per set (<code>Energy Holo</code>, <code>Quick Ball</code>, <code>Team Rocket R</code>, <code>Poké Ball</code>, <code>Master Ball</code>, <code>1st Edition</code>, <code>Shadowless</code>).</li>
+            </ul>
+          </div>
+          <figure class="shot-card" onclick="openLightbox(this)">
+            <img src="screenshots/desktop_live_scan.webp" alt="Desktop Live Scan view" loading="lazy" />
+            <figcaption>Desktop Live Scan queue &amp; Duplex AI controls (tap to zoom)</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- DESKTOP INVENTORY -->
+      <article id="desktop-inventory" class="section-card" data-platform="desktop">
+        <div class="section-head">
+          <h3>📚 Desktop: Inventory &amp; Visual Binder</h3>
+          <span class="badge badge-desktop">Desktop</span>
+        </div>
+        <div class="section-grid">
+          <div>
+            <div class="subhead">Full Collection Control</div>
+            <ul>
+              <li><strong>Set Pills &amp; Filters:</strong> Jump between sets with card counts and live stock values, filter by type (<code>Singles</code>, <code>Slabs</code>, <code>Sealed</code>, <code>Supplies</code>), condition, status, or bin.</li>
+              <li><strong>Bulk Edit &amp; Merge Duplicates:</strong> Update bins, prices, or statuses across selected cards in one go, or combine duplicate SKUs cleanly.</li>
+              <li><strong>Visual Binder Export:</strong> Generate a shareable HTML binder page (ready to host free on GitHub Pages) and copy clean set lists for buyers.</li>
+              <li><strong>Quick Pick Lookup (<span class="kbd">Ctrl+K</span>):</strong> Scan a QR or Code128 SKU label to find its bin and mark it sold instantly.</li>
+            </ul>
+          </div>
+          <figure class="shot-card" onclick="openLightbox(this)">
+            <img src="screenshots/desktop_inventory.webp" alt="Desktop Inventory tab with set pills" loading="lazy" />
+            <figcaption>Desktop Inventory with set pills and inline editing (tap to zoom)</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- DESKTOP LABELS -->
+      <article id="desktop-labels" class="section-card" data-platform="desktop">
+        <div class="section-head">
+          <h3>🏷️ Desktop: Labels &amp; Box Stickers</h3>
+          <span class="badge badge-desktop">Desktop</span>
+        </div>
+        <div class="section-grid">
+          <div>
+            <div class="subhead">Thermal Label Printing</div>
+            <ul>
+              <li><strong>QR &amp; Code128 SKU Labels:</strong> Print crisp sticker tags showing card name, set/number, condition, bin, price, and scannable SKU QR code.</li>
+              <li><strong>Box Stickers:</strong> Generate divider/box header labels straight from any set in Inventory.</li>
+              <li><strong>One-Tap Phone Print:</strong> Tap <em>Tag</em> on Android (in PC Companion Mode) to print directly through your desktop printer.</li>
+            </ul>
+          </div>
+          <figure class="shot-card" onclick="openLightbox(this)">
+            <img src="screenshots/desktop_labels.webp" alt="Desktop Labels tab preview" loading="lazy" />
+            <figcaption>Desktop Labels designer &amp; print queue (tap to zoom)</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- DESKTOP EXPORTS -->
+      <article id="desktop-exports" class="section-card" data-platform="desktop">
+        <div class="section-head">
+          <h3>📈 Desktop: Pricing, eBay UK &amp; Orders</h3>
+          <span class="badge badge-desktop">Desktop</span>
+        </div>
+        <div class="section-grid">
+          <div>
+            <div class="subhead">Multi-Channel Selling</div>
+            <ul>
+              <li><strong>Live UK Pricing:</strong> Refresh market prices and compute list prices with your markup rules before exporting.</li>
+              <li><strong>eBay UK CSV Export:</strong> Generates upload-ready CSVs and sanitizes special TCG symbols (such as <code>&male;</code>, <code>&female;</code>, <code>&#9733;</code>, <code>&#9671;</code>) to avoid eBay title rejection errors.</li>
+              <li><strong>Channel-Isolated Order Imports:</strong> Auto-detects Whatnot, eBay UK, and TikTok Shop CSVs so sales never get mixed between platforms.</li>
+              <li><strong>Delist Queue:</strong> Flags cross-listed items whenever they sell on another channel so you never double-sell.</li>
+            </ul>
+          </div>
+          <figure class="shot-card" onclick="openLightbox(this)">
+            <img src="screenshots/desktop_exports.webp" alt="Desktop Pricing and Export tab" loading="lazy" />
+            <figcaption>Desktop Pricing &amp; Export workspace (tap to zoom)</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- DESKTOP POS -->
+      <article id="desktop-pos" class="section-card" data-platform="desktop">
+        <div class="section-head">
+          <h3>🖥️ Desktop: POS Till</h3>
+          <span class="badge badge-desktop">Desktop</span>
+        </div>
+        <div class="section-grid">
+          <div>
+            <div class="subhead">In-Person &amp; Show Checkout</div>
+            <ul>
+              <li>Scan SKU labels with a USB barcode/QR scanner or search inventory directly to build a basket.</li>
+              <li>Apply deals, percentage discounts, trade-in credit, and split cash/card payments.</li>
+              <li>Automatically deducts stock, logs profit, and raises delist tasks for any cross-listed card sold.</li>
+            </ul>
+          </div>
+          <figure class="shot-card" onclick="openLightbox(this)">
+            <img src="screenshots/desktop_pos.webp" alt="Desktop POS Till tab" loading="lazy" />
+            <figcaption>Desktop POS Till checkout view (tap to zoom)</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- TROUBLESHOOTING & FAQ -->
+      <article id="faq" class="section-card" data-platform="all">
+        <div class="section-head">
+          <h3>❓ Troubleshooting &amp; FAQ</h3>
+          <span class="badge badge-both">All Users</span>
+        </div>
+
+        <details class="faq-item" open>
+          <summary>Why is my phone not connecting to my Windows PC?</summary>
+          <div class="faq-body">
+            Make sure PokeManager desktop is running and both devices are on the same Wi-Fi network (or both logged into Tailscale when away from home). Open <strong>Setup &rarr; Pair / Edit</strong> and re-scan the desktop QR code from the <code>Phone</code> button in the desktop top bar. If Windows Firewall blocks port <code>8000</code>, allow inbound connections for Python / PokeManager on your private network.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Android says "App not installed" when updating from an APK.</summary>
+          <div class="faq-body">
+            Google Play signs Play Store builds with Google's Play App Signing key, while direct APKs are signed with the release upload keystore. If you originally installed from Google Play, update through Google Play Console / Play Store rather than sideloading the APK on top.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>My card scan matched the wrong card or condition estimate. How do I fix it?</summary>
+          <div class="faq-body">
+            Tap <strong>Fix Card</strong> on any scan or stock item to pick the exact match manually. On Desktop, every correction is logged for <code>ScanAdapterNet</code> training so accuracy improves after a <strong>Quick Fit (2s)</strong> retrain. For Duplex AI condition, remember it is an estimate to speed up grading; always verify sleeve glare or edge creases before confirming.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I move stock I scanned offline on my phone onto my PC?</summary>
+          <div class="faq-body">
+            Switch Android to <strong>PC Companion Mode</strong> while connected to your PC. In <strong>Setup &rarr; Phone Backup &amp; Export</strong>, tap <strong>Push Standalone Phone SKU(s) to PC</strong>. Always export a <code>.json</code> backup first for extra peace of mind.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Where do I report a bug or request a feature?</summary>
+          <div class="faq-body">
+            Tap <strong>Setup &rarr; Send Feedback</strong> inside the Android app, or open an issue directly on <a href="https://github.com/xHeffer/PokeManager/issues" target="_blank" rel="noopener">GitHub Issues</a>. Including your app version (shown at the bottom of Setup / top bar on Desktop) and a screenshot helps us fix issues much faster.
+          </div>
+        </details>
+      </article>
+    </main>
+  </div>
+
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()" role="dialog" aria-label="Zoomed screenshot">
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCap"></p>
+  </div>
+
+  <footer>
+    PokeManager Illustrated Help Guide (v1.9.9) &middot; Works offline inside both Android and Windows Desktop.
+  </footer>
+
+  <script>
+    const searchInput = document.getElementById('guideSearch');
+    const filterBtns = Array.from(document.querySelectorAll('.pill-btn'));
+    const cards = Array.from(document.querySelectorAll('.section-card'));
+    const noResults = document.getElementById('noResults');
+    let activeFilter = 'all';
+
+    function applyFilters() {
+      const q = (searchInput.value || '').trim().toLowerCase();
+      let visibleCount = 0;
+      for (const card of cards) {
+        const plat = card.dataset.platform || 'all';
+        const platOk = activeFilter === 'all' || plat === 'all' || plat === activeFilter;
+        const textOk = !q || card.textContent.toLowerCase().includes(q);
+        const show = platOk && textOk;
+        card.classList.toggle('hidden', !show);
+        if (show) visibleCount++;
+      }
+      noResults.style.display = visibleCount === 0 ? 'block' : 'none';
+    }
+
+    searchInput.addEventListener('input', applyFilters);
+    for (const btn of filterBtns) {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeFilter = btn.dataset.filter || 'all';
+        applyFilters();
+      });
+    }
+
+    function openLightbox(fig) {
+      const img = fig.querySelector('img');
+      const cap = fig.querySelector('figcaption');
+      if (!img) return;
+      document.getElementById('lightboxImg').src = img.src;
+      document.getElementById('lightboxImg').alt = img.alt || '';
+      document.getElementById('lightboxCap').textContent = cap ? cap.textContent : '';
+      document.getElementById('lightbox').classList.add('open');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+  </script>
+</body>
+</html>
+
